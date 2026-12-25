@@ -253,8 +253,8 @@ export function buildCatalog(input: Record<string, unknown>, generatedAt = new D
       const profit = entity.perennial == null && growthDays > 0 && entity.buy_price != null && entity.sell_price != null
         ? calculateCropProfit({seedCost: Number(entity.buy_price), harvestValue: Number(entity.sell_price) * Number(entity.harvest_quantity ?? 1), growthDays, regrowDays})
         : null;
-      entity.harvests_per_season = profit?.harvests ?? null;
-      entity.season_profit = profit?.net ?? null;
+      entity.harvests_per_season = profit?.seasonHarvests ?? null;
+      entity.season_profit = profit?.seasonNet ?? null;
       entity.profit_per_day = profit?.perDay ?? null;
       for (const target of [entity, ...(entity.harvest_item_ids as string[] | undefined ?? []).map((id) => byId[id])]) {
         if (target) {

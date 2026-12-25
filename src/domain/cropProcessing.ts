@@ -1,5 +1,6 @@
 import type {Catalog, Entity} from '../data/types';
 import {bearingHarvests, shrubCoProducts, type Harvest} from './perennial';
+import {cropSchedule} from './profit';
 import {qualityPrice, type Quality, type QualityTarget} from './quality';
 
 export type CropProcessingResult = {crop: Entity; process: Entity | null; output: Entity; harvestCount: number; harvested: number; batches: number; seedCost: number; revenue: number; net: number; processingGain: number; machineDays: number; finishDay: number; netPerDay: number; soldWithinMonth: number; monthNet: number;
@@ -32,15 +33,12 @@ function schedule(crop: Entity, days: number, plantedAhead: boolean): {harvests:
   const growth = Number(crop.growth_days);
   const quantity = Number(crop.harvest_quantity);
   const perennial = crop.perennial;
-  if (!growth) return null;
+  if (!(growth > 0)) return null;
   if (!perennial) {
     if (!quantity) return null;
-    const harvests: Harvest[] = [];
-    const regrow = Number(crop.regrow_days) || 0;
-    for (let day = growth; day <= days; day += regrow || growth) harvests.push({day, quantity});
-    // Long-growing crops retain a first-cycle estimate, but no fictitious monthly sale.
-    if (!harvests.length) harvests.push({day: growth, quantity});
-    return {harvests, plantings: regrow ? 1 : harvests.length, regrows: regrow > 0};
+    const {count, interval, regrows} = cropSchedule(growth, Number(crop.regrow_days), days);
+    const harvests = Array.from({length: count}, (_, i) => ({day: growth + i * interval, quantity}));
+    return {harvests, plantings: regrows ? 1 : count, regrows};
   }
   const harvests = bearingHarvests(perennial, quantity, plantedAhead ? 1 : growth, days);
   return harvests?.length ? {harvests, plantings: 1, regrows: true} : null;
