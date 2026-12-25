@@ -34,7 +34,7 @@ from honogurashi_extractor.probe import _string_groups
 
 parser = argparse.ArgumentParser(description=__doc__)
 add_game_dir(parser)
-parser.add_argument('--snapshot', type=Path, default=Path('data/generated/build-25640656'))
+parser.add_argument('--snapshot', type=Path, default=Path('data/generated/build-27130486'))
 parser.add_argument('--output', type=Path, default=Path('data/sources/game-cooking.json'))
 args = parser.parse_args()
 

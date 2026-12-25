@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import visitor from '../../data/sources/game-mystery-visitor.json';
-import characters from '../../data/generated/build-25640656/entities/characters.json';
+import characters from '../../data/generated/build-27130486/entities/characters.json';
 import { homePortraits, portraits } from '../components/art/portraitCatalog';
 import { buildCatalog } from './catalog';
 import { visitorGuide, visitorId } from './mysteryVisitor';

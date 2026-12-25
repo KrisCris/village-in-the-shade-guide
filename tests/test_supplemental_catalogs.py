@@ -18,6 +18,14 @@ def source(name):
     return json.loads((ROOT / 'data/sources' / f'game-{name}.json').read_text('utf8'))
 
 
+def test_stable_placements_keep_all_six_model_anchors():
+    placements = {row['code']: row for row in source('save-placements')['placements']}
+    for index, (x, y) in enumerate([(-2, -33), (-102, -121), (-192, -211)], start=1):
+        code = f'LIVESTOCK_PLACEMENT_ID_STABLE_{index}'
+        assert placements[code]['anchor'] == [x, y]
+        assert placements[code + '_MIRROR']['anchor'] == [-x, y]
+
+
 def fixture_table(size, scalars, strings):
     row = bytearray(size)
     pool = bytearray()
@@ -95,7 +103,7 @@ def test_livestock_sale_gift_follows_the_variant_items(monkeypatch, tmp_path):
     row = fixture_table(344, {0:1, 112:1, 116:130040, 124:97, 232:700010,
                               256:3, 260:131020, 268:40, 272:1, 276:130180, 284:30, 288:1, 300:15},
                         {8:'LIVESTOCK_ID_TEST', **block(16,'ニワトリ','雞','鸡')})
-    entities = tmp_path/'data/generated/build-25640656/entities'
+    entities = tmp_path/'data/generated/build-27130486/entities'
     entities.mkdir(parents=True)
     (tmp_path/'data/sources').mkdir()
     (entities/'items.json').write_text(json.dumps([
@@ -115,7 +123,7 @@ def test_livestock_sale_gift_follows_the_variant_items(monkeypatch, tmp_path):
 
 
 def test_refreshed_supplemental_references_resolve():
-    entities=ROOT/'data/generated/build-25640656/entities'
+    entities=ROOT/'data/generated/build-27130486/entities'
     load=lambda name: json.loads((entities/f'{name}.json').read_text('utf8'))
     items={item['numeric_id']:item['id'] for item in load('items')}
     item_ids=set(items.values())

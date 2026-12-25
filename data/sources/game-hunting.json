@@ -1,5 +1,5 @@
 {
- "source": "placementcreature.dat, creature.dat, attack.dat, gimmick.dat, gamedefine.dat, village.exe 0x1402C4900, map head data/map/map_0000_ver120_spr.ymwr.head + scripts ai_creature_hunting_template.lub, ai_creature_statemachine_template.lub, ai_creature_squirrel.lub, ai_creature_rabbit.lub, ai_creature_pheasant.lub, ai_creature_fox.lub, ai_creature_raccoon_dog.lub, ai_creature_weasel.lub, ai_creature_boar.lub, ai_creature_deer.lub, ai_creature_bear.lub, gimmick_creature_escape_route.lub, gimmick_hunting_license_sign_fence.lub, gimmick_box_trap.lub, gimmick_bind_trap.lub, event_check_daily.lub",
+ "source": "placementcreature.dat, creature.dat, attack.dat, gimmick.dat, gamedefine.dat, build 25640656 village.exe 0x1402C4900, map head data/map/map_0000_ver120_spr.ymwr.head + scripts ai_creature_hunting_template.lub, ai_creature_statemachine_template.lub, ai_creature_squirrel.lub, ai_creature_rabbit.lub, ai_creature_pheasant.lub, ai_creature_fox.lub, ai_creature_raccoon_dog.lub, ai_creature_weasel.lub, ai_creature_boar.lub, ai_creature_deer.lub, ai_creature_bear.lub, gimmick_creature_escape_route.lub, gimmick_hunting_license_sign_fence.lub, gimmick_box_trap.lub, gimmick_bind_trap.lub, event_check_daily.lub",
  "script_sha256": {
   "ai_creature_hunting_template": "91df5d2e37454c1a113bd7eb5b40db029512b38b386bf92cdae5b7e7f83493c4",
   "ai_creature_statemachine_template": "062cd786540a9b470b93f28683de8b9e43a3f4bbebdaf1c6be4ca8ba56a96acf",
@@ -16,7 +16,7 @@
   "gimmick_hunting_license_sign_fence": "5519bba34777d352fa54eb265eb43dbd29863e4f37bcd4b624f95ba531485f65",
   "gimmick_box_trap": "fd8c94d19428abcf3ae16117b78cb7f5adc13e7524d59d10de662713c3baf019",
   "gimmick_bind_trap": "0a9d8e78183e0d8eb5bb35a6cc8b3704a75135ff071faa2a62e3778968a65bb0",
-  "event_check_daily": "af04dad204746187dacc774e4ca898f569d6fcce535324203253234896b0e381"
+  "event_check_daily": "d367e37bb1842a0ef6ae6c68ce96746bda644581f2581906ad04d4cc646f0837"
  },
  "hp_per_heart": 4,
  "grid": 45,

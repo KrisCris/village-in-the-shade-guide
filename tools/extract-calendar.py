@@ -1,6 +1,6 @@
 """Extract the village calendar: festivals, the monthly Evaluation, festival eves, weekdays and gift limits.
 
-Read from event.dat, string.dat, gamedefine.dat and common.lub (Steam build 25640656); every value
+Read from event.dat, string.dat, gamedefine.dat and common.lub (Steam build 27130486); every value
 below is asserted, so a changed table stops the run.
 - event.dat rows: u32 type at byte 32, a count-prefixed u64 target list at 36, 32 fixed bytes, then the
   count-prefixed u64 required and excluded flag lists, a (year, season, day, operator) date gate and the
@@ -145,8 +145,8 @@ assert logs['LOG_ERROR_PRESENT_DAY_LIMIT']['en'] == 'Only one gift can be given 
 assert logs['LOG_ERROR_PRESENT_WEEK_LIMIT']['en'] == 'Only two gifts can be given per week.'
 
 out = dict(
-    source='Steam build 25640656: event.dat, string.dat, gamedefine.dat, logtext.dat; scripts common.lub (isBeforeFestival), '
-           'event_check_late_night.lub; village.exe 0x140106930 (weekday), 0x14029ac30 (gift limits)',
+    source='Steam build 27130486: event.dat, string.dat, gamedefine.dat, logtext.dat; scripts common.lub (isBeforeFestival), '
+           'event_check_late_night.lub; build 25640656 village.exe 0x140106930 (weekday), 0x14029ac30 (gift limits)',
     days_per_season=28,
     week=dict(first_day_weekday=0, weekday_names=[strings[f'STR_ID_WEEK_{d}'] for d in week]),
     birthday_label=strings['STR_ID_CALENDAR_BIRTHDAY'],

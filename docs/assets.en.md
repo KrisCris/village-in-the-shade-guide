@@ -8,7 +8,7 @@ Most images on the site are extracted from the game files and stored in the repo
 
 | Path | Contents | Source |
 | --- | --- | --- |
-| `public/icons/generated/items/` | item icons (fish and recipes reuse them by item ID) | build `25640656` item table → icon table → texture reference, cropped by coordinates |
+| `public/icons/generated/items/` | item icons (fish and recipes reuse them by item ID) | build `27130486` item table → icon table → texture reference, cropped by coordinates |
 | `public/icons/generated/livestock/` | livestock icons | the game's own livestock icons |
 | `public/icons/generated/ui/` | UI icons such as quality stars, friendship hearts and stamina | `tools/extract-save-editor-icons.py`; crop coordinates in the folder's `sources.json` |
 | `public/icons/fallback/` | placeholder shapes for missing icons | drawn by the author; not the item's real appearance |

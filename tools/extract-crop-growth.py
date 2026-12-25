@@ -22,7 +22,7 @@ from honogurashi_extractor.probe import _string_groups
 from honogurashi_extractor.table import read_table
 
 ROOT = Path(__file__).resolve().parents[1]
-SNAPSHOT = ROOT / 'data/generated/build-25640656/entities/crops.json'
+SNAPSHOT = ROOT / 'data/generated/build-27130486/entities/crops.json'
 ART = ROOT / 'public/maps/farm'
 
 
@@ -58,7 +58,7 @@ def main():
                     sprite['paint'] = list(boxes[sprite['file']])
         crops[crop['id']] = forms
     output = {
-        'source': 'Steam build 25640656 crops.dat GrowInfo stages + public/maps/farm/manifest.json sprites',
+        'source': 'Steam build 27130486 crops.dat GrowInfo stages + public/maps/farm/manifest.json sprites',
         'note': 'crop -> crops.dat form id -> [growth points, form after harvest or axe (0 removes the plant), sprite or [spring, summer, autumn, winter] sprites]; paint: painted bounds around the ground point',
         'crops': crops,
     }

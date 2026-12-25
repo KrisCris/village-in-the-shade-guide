@@ -26,7 +26,7 @@ from honogurashi_extractor.probe import _string_groups
 from honogurashi_extractor.table import read_table
 
 ROOT = Path(__file__).resolve().parents[1]
-ITEMS = ROOT / 'data/generated/build-25640656/entities/items.json'
+ITEMS = ROOT / 'data/generated/build-27130486/entities/items.json'
 CROP_CATEGORIES = {'ITEM_CATEGORY_CROPS', 'ITEM_CATEGORY_FLOWER', 'ITEM_CATEGORY_FRUIT'}
 DEFINES = ('HARVEST_COUNT_RATE_', 'ITEM_SELLING_PRICE_RATE_', 'ITEM_RANK_', 'LIVESTOCK_LOVE_RATE_MAX', 'LIVESTOCK_MOOD_THRESHOLD_')
 FLAGS = ('GAME_FLAG_STORY_01_022', 'GAME_FLAG_FAIR_REPLYED', 'GAME_FLAG_FAIR_CROPS', 'GAME_FLAG_FAIR_LIVESTOCK', 'GAME_FLAG_FAIR_HORSE',
@@ -89,8 +89,8 @@ def main():
         seed['harvest_item_ids'].sort(key=lambda item_id: item_id != seed['count_item_id'])
 
     output = dict(
-        source='Steam build 25640656 gamedefine.dat, item.dat tagID@24 / needValue@28, fertilizer.dat rate@16, gameflag.dat; village.exe for the rules',
-        build='25640656',
+        source='Steam build 27130486 gamedefine.dat, item.dat tagID@24 / needValue@28, fertilizer.dat rate@16, gameflag.dat; build 25640656 village.exe for the rules',
+        build='27130486',
         harvest_count_rates={rank: float(rate) for rank, rate in rates.items()},
         sell_price_rates={rank: float(defines[f'ITEM_SELLING_PRICE_RATE_{rank.upper()}']) for rank in ('normal', 'copper', 'silver', 'gold', 'brand')},
         item_ranks={name: int(value) for name, value in defines.items() if name.startswith('ITEM_RANK_')},

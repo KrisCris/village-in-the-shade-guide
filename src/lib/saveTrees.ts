@@ -1,4 +1,4 @@
-import crops from '../../data/generated/build-25640656/entities/crops.json';
+import crops from '../../data/generated/build-27130486/entities/crops.json';
 import sapTrees from '../../data/sources/game-sap-trees.json';
 import { tr } from '../i18n/active';
 import { decodeSave } from './saveEditor';

@@ -25,7 +25,7 @@ def localized(t, row, offset):
     return {locale: string(t,row,offset+i*8) for i,locale in enumerate(('ja','en','fr','es','zh-TW','ko','zh-CN'))}
 
 def write(name, value):
-    value['build_id'] = '25640656'
+    value['build_id'] = '27130486'
     a.output_dir.mkdir(parents=True, exist_ok=True)
     (a.output_dir / f'game-save-{name}.json').write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', 'utf8')
 
@@ -59,7 +59,7 @@ for row in t.records:
     tail = cursor + 12 + u32(row, cursor + 8) * 16
     variants = [dict(index=i, texture=u64(row, tail + 20 + i * 8), icon=u64(row, tail + 44 + i * 8), itemId=u64(row, tail + 100 + i * 8)) for i in range(3) if u64(row, tail + 44 + i * 8)]
     animals.append(dict(id=u64(row, 0), code=string(t, row, 8), name=string(t, row, 64), nameTranslations=localized(t,row,16), houseType=u32(row, 96), features=features, heartUnit=300 if 11 in features else 400, growDays=u32(row, 72), adultId=u64(row, 76), variants=variants))
-write('animals', dict(source='livestock.dat; native love level 0x140114A60 tests feature11, divides by300/400, clamps at5', animals=animals))
+write('animals', dict(source='livestock.dat; build 25640656 native love level 0x140114A60 tests feature11, divides by300/400, clamps at5', animals=animals))
 
 t = table('gimmick')
 machines = []
@@ -81,7 +81,7 @@ for row in table('gimmickprocess').records:
     processes.append(dict(id=u64(row, 0), machines=[u64(row, 28 + index * 8) for index in range(count)], inputs=inputs, output=u64(row, offset + 24), count=u32(row, offset + 32), minutes=u32(row, offset + 36)))
 process_machine_ids = {id for recipe in processes for id in recipe['machines']}
 machines = [machine for machine in machines if machine['id'] in process_machine_ids or machine['mode'] == 'collector']
-write('machines', dict(source='gimmick.dat and gimmickprocess.dat; native GimmickProcessPushItem 0x14027BE10: job material pointer stride eight at 0x14027C3DD, pointer storage at 0x14027C713; durations in seconds', machines=machines, specialContainers=special_containers, processes=processes))
+write('machines', dict(source='gimmick.dat and gimmickprocess.dat; build 25640656 native GimmickProcessPushItem 0x14027BE10: job material pointer stride eight at 0x14027C3DD, pointer storage at 0x14027C713; durations in seconds', machines=machines, specialContainers=special_containers, processes=processes))
 
 origins = {}
 for row in table('mapgroup').records:
@@ -90,6 +90,9 @@ for row in table('mapgroup').records:
         offset = 36 + index * 16
         origins[u64(row, offset)] = (u32(row, offset + 8), u32(row, offset + 12))
 t = table('livestockplacement')
+# The stable moves. Its three positions are attachment points on arc_1201,
+# sequence 110 (posIN01–03), not map coordinates. See docs/save-editor.en.md.
+stable_anchors = [(-2, -33), (-102, -121), (-192, -211)]
 placements = []
 for row in t.records:
     count = u32(row, 72)
@@ -98,7 +101,11 @@ for row in t.records:
     if map_id not in origins: continue
     x, y = origins[map_id]
     placements.append(dict(id=u64(row, 0), code=string(t, row, 8), houseType=u32(row, 16), special=bool(u32(row, 20)), mapId=map_id, mapGroup=1, x=x + u32(row, 56), y=y + u32(row, 60), requires=[u64(row, 76 + index * 8) for index in range(count)], excludes=[u64(row, offset + 4 + index * 8) for index in range(u32(row, offset))]))
-write('placements', dict(source='livestockplacement.dat/mapgroup.dat; historical build24969282 native 0x14013BB50/0x14013AD30 availability, 0x1401050A0 base position', placements=placements))
+    stable = re.fullmatch(r'LIVESTOCK_PLACEMENT_ID_STABLE_(\d+)(_MIRROR)?', placements[-1]['code'])
+    if stable:
+        dx, dy = stable_anchors[int(stable[1]) - 1]
+        placements[-1]['anchor'] = [-dx if stable[2] else dx, dy]
+write('placements', dict(source='livestockplacement.dat/mapgroup.dat; historical build24969282 native 0x14013BB50/0x14013AD30 availability, 0x1401050A0 base position; stable anchors are posIN01-03 of arc_1201 sequence 110 relative to the stable gimmick (x negated when mirrored)', placements=placements))
 
 t = table('quest')
 quests = [dict(id=u64(row, 0), code=string(t, row, 8), name=string(t, row, 68), description=string(t, row, 180),

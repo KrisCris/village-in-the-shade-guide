@@ -6,7 +6,7 @@ An unofficial wiki and strategy guide for *Village in the Shade* (ほの暮し�
 
 The site is available in Simplified Chinese, Traditional Chinese, Japanese and English. [Visit the site](https://kriscris.github.io/village-in-the-shade-guide/en/)
 
-Data comes directly from the game files, with names, descriptions and icons matching the game. The project's guides, interactive maps and planning tools are built around these game records. The current snapshot is Steam build `25640656`, patch 1.30.
+Data comes directly from the game files, with names, descriptions and icons matching the game. The project's guides, interactive maps and planning tools are built around these game records. The current snapshot is Steam build `27130486`.
 
 ## What's on the site
 
@@ -64,7 +64,7 @@ The save editor's regression tests use the author's test saves. CI decrypts `tes
 | `src/domain/` | profit calculations, workflow simulation and entity relationships |
 | `src/data/`, `src/lib/` | data access, save reading and writing, shared utilities |
 | `src/i18n/` | UI locales and translation catalogs |
-| `data/generated/build-25640656/` | current game snapshot (patch 1.30), with older builds `25311578` and `24969282` kept for comparison |
+| `data/generated/build-27130486/` | current game snapshot, with builds `25640656`, `25311578` and `24969282` kept for comparison |
 | `data/sources/` | maps, rules, save editor catalogs and other targeted data |
 | `docs/` | documentation and data evidence |
 | `public/` | icons, maps, scenery, portraits and other assets |

@@ -2,7 +2,7 @@
   "exchanges": [
     {
       "id": "thunder_beast",
-      "name": "雷獸",
+      "name": "雷兽",
       "input_item_ids": [
         "ITEM_ID_CROPS_ASPARAGUS",
         "ITEM_ID_CROPS_CABBAGE",
@@ -45,7 +45,7 @@
         "es": "Raiju, bestia del trueno",
         "zh-TW": "雷獸",
         "ko": "뇌수",
-        "zh-CN": ""
+        "zh-CN": "雷兽"
       }
     },
     {
@@ -82,7 +82,7 @@
         "es": "Tofu Kozo",
         "zh-TW": "豆腐小僧",
         "ko": "두부동자",
-        "zh-CN": ""
+        "zh-CN": "豆腐小僧"
       }
     },
     {
@@ -146,7 +146,7 @@
         "es": "Nekomata",
         "zh-TW": "貓又",
         "ko": "네코마타",
-        "zh-CN": ""
+        "zh-CN": "猫又"
       }
     }
   ]

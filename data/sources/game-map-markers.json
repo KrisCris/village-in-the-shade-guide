@@ -315,7 +315,7 @@
       "y": 16583,
       "kind": "book",
       "id": "LOSTBOOK_ID_16",
-      "name": "《消失在怪物背上的少女》",
+      "name": "《消失于怪物背上的少女》",
       "nameTranslations": {
         "ja": "異形の背に消えし娘",
         "en": "Gone with the Grotesque",
@@ -323,7 +323,7 @@
         "es": "La doncella y la criatura",
         "zh-TW": "《消失於怪物背上的少女》",
         "ko": "요괴의 등 뒤로 사라진 처자",
-        "zh-CN": "《消失在怪物背上的少女》"
+        "zh-CN": "《消失于怪物背上的少女》"
       },
       "item_numeric_id": 639216,
       "prerequisite_flag": 14999,
@@ -546,7 +546,7 @@
       "y": 15392,
       "kind": "book",
       "id": "LOSTBOOK_ID_31",
-      "name": "《潜伏在地底的蛇》",
+      "name": "《潜伏于地底的蛇》",
       "nameTranslations": {
         "ja": "地に潜むヘビ",
         "en": "The Earth-Lurking Snake",
@@ -554,7 +554,7 @@
         "es": "La serpiente bajo tierra",
         "zh-TW": "《潛伏於地底的蛇》",
         "ko": "땅에 숨은 뱀",
-        "zh-CN": "《潜伏在地底的蛇》"
+        "zh-CN": "《潜伏于地底的蛇》"
       },
       "item_numeric_id": 639231,
       "prerequisite_flag": 13000,
@@ -714,7 +714,7 @@
       "y": 21416,
       "kind": "book",
       "id": "LOSTBOOK_ID_40",
-      "name": "《风土病的回报书》",
+      "name": "《风土病的报告书》",
       "nameTranslations": {
         "ja": "風土病の報告書",
         "en": "Endemic Disease Report",
@@ -722,7 +722,7 @@
         "es": "Informe sobre enfermedad endémica",
         "zh-TW": "《風土病的報告書》",
         "ko": "풍토병 보고서",
-        "zh-CN": "《风土病的回报书》"
+        "zh-CN": "《风土病的报告书》"
       },
       "item_numeric_id": 639240,
       "prerequisite_flag": 14999,

@@ -1,15 +1,15 @@
 {
-  "build_id": "25640656",
+  "build_id": "27130486",
   "source": "construction.dat, facility.dat, gamedefine.dat, event.dat, gameflag.dat, livingtank.dat, secretquest.dat, map_0000_ver120 head; hand-traced scripts listed in tools/extract-construction.py",
   "sha256": {
-    "construction.dat": "f2263be4eff01da114c1391ec15f0012c5890df039e08308cb7134623083a6c5",
+    "construction.dat": "d9f637a4a2adeaa1aef8d5fe800534545176f102bc33c1027df6fe0e25c0ed3a",
     "event.dat": "0087c8a5ab83fb4848d06741af74047467a2946233381fe0351095a65d286547",
     "facility.dat": "edfa1da3e7b07dea02dfcecd5bc6ca465ebd1e4cf118d3bf627bf8002b5ea215",
     "gamedefine.dat": "db3474fcb09e069565c395b2531f2a90f67c140a37d212c05e7ed9540a15958e",
     "gameflag.dat": "e921afafd92d3b2434e78609971cb47f37c4ad973288f993388010a8d811102e",
-    "gimmick.dat": "3aae4b76e1311e8b98b9f116b42f2b9fe42877fd8aae2bf9963190447653dc17",
+    "gimmick.dat": "f9087b17d852ac84011b34be2dd4004083bcf20aeb01acd33d845c1a86486c30",
     "livingtank.dat": "a8a3bf3d1c2ee59ad69901f621fc1f845c0450f9d68f78b22e2acfd910b29a89",
-    "map_0000_ver120_aut.ymwr.head": "8bfc4ba0f271a6602bc33d02eeb2fbf43484554f62b9c13923f99fe827900e59",
+    "map_0000_ver120_aut.ymwr.head": "d2c4370217854c71e507781b8f65050647612fbbfd673acde228d87a4b3ce4bd",
     "secretquest.dat": "5bb88ef5cf63c58406f3377e3fbf54040c7a66138830415885c66aa795663487"
   },
   "scripts": {
@@ -56,8 +56,8 @@
       "description": {
         "ja": "新しくリフォームされた、小さなお家。キッチンが設置され、部屋も少し広くなる。壁紙と床の変更ができるようになる。",
         "en": "A small, newly renovated house. Installs a kitchen, and increases the size of the interior. Wallpaper and flooring can be changed.",
-        "zh-CN": "翻新后的小房屋。可以设置厨房，房间也会稍微变宽敞。并且可以更换房间壁纸与地板的式样。",
-        "zh-TW": "翻新後的小房屋。可以設置廚房，房間也會稍微變寬敞。並且可以更換房間壁紙與地板的樣式。"
+        "zh-CN": "翻新后的小房屋。增设了厨房，房间也会稍微变宽敞。并且可以更换房间壁纸与地板的式样。",
+        "zh-TW": "翻新後的小房屋。增設廚房，房間也會稍微變寬敞。並且可以更換房間壁紙與地板的樣式。"
       }
     },
     {
@@ -83,8 +83,8 @@
       "description": {
         "ja": "二階が増築されたお家。部屋が増え、土間も少し広くなる。たくさんの家具を置けるようになる。",
         "en": "A house with an additional floor. Adds rooms, and increases the size of the central living space. Its spaciousness allows for the placement of more furniture.",
-        "zh-CN": "增建了二楼的房屋。可以增加房间，玄关处也会稍微变宽敞。并且可以放得下更多家具，",
-        "zh-TW": "增建了二樓的房屋。可以增加房間，玄關處也會稍微變寬敞。並且可以放得下更多家具，"
+        "zh-CN": "增建了二楼的房屋。增加了房间，玄关处也会变得更宽敞。并且可以放得下更多家具。",
+        "zh-TW": "增建了二樓的房屋。擴增二樓房間，玄關處也會稍微變寬敞。並且可以放得下更多家具。"
       }
     },
     {
@@ -290,8 +290,8 @@
       "description": {
         "ja": "鳥の家畜を、８羽まで飼育できる小屋。庭には最大４軒まで建てられる。６×７マスの建築スペースが必要。",
         "en": "A coop that can house up to 8 fowl. Maximum of 4 to a farm. Requires 6×7 squares of construction space.",
-        "zh-CN": "最多可以饲养8只家禽的鸟屋。庭院中最多可建造4座。需要6×7格的建筑空间。",
-        "zh-TW": "最多可以飼養8隻家禽的鳥屋。庭院中最多可建造4座。需要6×7格的建築空間。"
+        "zh-CN": "最多可以饲养8只家禽的小屋。庭院中最多可建造4座。需要6×7格的建筑空间。",
+        "zh-TW": "最多可以飼養8隻家禽的小屋。庭院中最多可建造4座。需要6×7格的建築空間。"
       }
     },
     {
@@ -328,8 +328,8 @@
       "description": {
         "ja": "鳥の家畜を、８羽まで飼育できる小屋。庭には最大４軒まで建てられる。６×７マスの建築スペースが必要。",
         "en": "A coop that can house up to 8 fowl. Maximum of 4 to a farm. Requires 6×7 squares of construction space.",
-        "zh-CN": "最多可以饲养8只家禽的鸟屋。庭院中最多可建造4座。需要6×7格的建筑空间。",
-        "zh-TW": "最多可以飼養8隻家禽的鳥屋。庭院中最多可建造4座。需要6×7格的建築空間。"
+        "zh-CN": "最多可以饲养8只家禽的小屋。庭院中最多可建造4座。需要6×7格的建筑空间。",
+        "zh-TW": "最多可以飼養8隻家禽的小屋。庭院中最多可建造4座。需要6×7格的建築空間。"
       }
     },
     {
@@ -431,7 +431,7 @@
       "description": {
         "ja": "ウマを３頭まで飼育できる小屋。この建物は、庭に１つしか建てられない。８×４マスの建築スペースが必要。",
         "en": "A stable that can house up to 3 horses. Maximum of 1 to a farm. Requires 8×4 squares of construction space.",
-        "zh-CN": "最多可以饲养3头马的马厩。此建筑物于庭院中最多只可建造1座。需要8×4格的建筑空间。",
+        "zh-CN": "最多可以饲养3匹马的马厩。此建筑物于庭院中最多只可建造1座。需要8×4格的建筑空间。",
         "zh-TW": "最多可以飼養3頭馬的馬廄。此建築物於庭院中最多只可建造1座。需要8×4格的建築空間。"
       }
     },
@@ -1082,8 +1082,8 @@
       "description": {
         "ja": "庭の裏道を塞いでいる瓦礫の撤去。庭から石切場へ繋がる道が開通する。",
         "en": "Removing the debris from behind the farm will allow for travel from between the farm to the quarry.",
-        "zh-CN": "清除堵住庭院小路的瓦砾，能够开通通往采石场的道路。",
-        "zh-TW": "清除堵住庭院小路的瓦礫，能夠開通通往採石場的道路。"
+        "zh-CN": "清除堵住庭院后方小路的瓦砾，能够开通通往采石场的道路。",
+        "zh-TW": "清除堵住庭後方小路的瓦礫，能夠開通通往採石場的道路。"
       }
     },
     {

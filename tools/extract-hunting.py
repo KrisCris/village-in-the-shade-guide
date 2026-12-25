@@ -64,7 +64,7 @@ reviewed={
     'gimmick_hunting_license_sign_fence':'5519bba34777d352fa54eb265eb43dbd29863e4f37bcd4b624f95ba531485f65',
     'gimmick_box_trap':'fd8c94d19428abcf3ae16117b78cb7f5adc13e7524d59d10de662713c3baf019',
     'gimmick_bind_trap':'0a9d8e78183e0d8eb5bb35a6cc8b3704a75135ff071faa2a62e3778968a65bb0',
-    'event_check_daily':'af04dad204746187dacc774e4ca898f569d6fcce535324203253234896b0e381',
+    'event_check_daily':'d367e37bb1842a0ef6ae6c68ce96746bda644581f2581906ad04d4cc646f0837',
 }
 scripts={}
 for name,digest in reviewed.items():
@@ -282,7 +282,7 @@ for key in ANIMALS:
 assert [animals[k]['hit']['hp'] for k in ('BOAR','BOAR_BIG','DEER','DEER_BIG','BEAR','BEAR_BIG','FOX')]==[4,10,12,14,16,21,1]
 
 out=dict(
-    source='placementcreature.dat, creature.dat, attack.dat, gimmick.dat, gamedefine.dat, village.exe 0x1402C4900, map head '
+    source='placementcreature.dat, creature.dat, attack.dat, gimmick.dat, gamedefine.dat, build 25640656 village.exe 0x1402C4900, map head '
            +heads['MAP_ID_OPENWORLD']+' + scripts '+', '.join(f'{k}.lub' for k in reviewed),
     script_sha256=reviewed,
     hp_per_heart=HEART,

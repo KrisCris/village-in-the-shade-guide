@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import rewards from '../../data/generated/build-25640656/entities/hunt-rewards.json';
+import rewards from '../../data/generated/build-27130486/entities/hunt-rewards.json';
 import { huntRewardOdds } from './huntRewards';
 
 const byId = new Map(rewards.map((reward) => [reward.id, reward]));

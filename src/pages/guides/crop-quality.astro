@@ -70,7 +70,7 @@ const fairs=new Set(entries.map(e=>e.seed??e.animal)).size;
 <li>{t('当天和工作人员说话，从背包里选一样作物出品。评分只看这件作物的品质：金★ S，银★ A，铜★ B，无星 C。评完作物会还给你。')}</li>
 <li>{t('作物拿到 S 后要给它起品牌名。从此这种作物每次收获都是品牌，不再看收获数；共用计数的收获物也一起变成品牌。')}</li>
 <li>{t('已经是品牌的作物再出品，评语还是 S，不会再起名，所以每次品评会最好换一种还没有品牌的作物。')}</li>
-</ol><p>{t('第一次在品评会出品后，不论哪个部门，杂货店开始卖茶树苗；秋季品评会的第二天起，杂货店开始卖香菇、鸿喜菇和木耳栽培包。')}</p></section>
+</ol><p>{t('第一次在品评会出品后，不论哪个部门，杂货店开始卖茶树苗；秋季品评会的第二天起，杂货店开始卖香菇、斑玉蕈和木耳栽培包。')}</p></section>
 <section id="animals"><h2>{t('畜产品的品质')}</h2><p set:html={tHtml('畜产品不看收获数，看产出它的那只家畜。在家畜或马的品评会拿到 S 的那一只会成为品牌家畜，它产的东西全部是品牌。拿 S 要多少分见<a href="/guides/livestock-plan/#fair">品评会怎么算名次</a>。')} /><p>{t('其他家畜按亲密度等级和心情决定品质，最高只到金★。亲密度每 {per} 点一级，鸡等亲密度上限 {easyMax} 的家畜每 {easyPer} 点一级，最高 5 级。',{per:animals.love_rate_per_level,easyMax:animals.love_rate_max_easy,easyPer:animals.love_rate_per_level_easy})}</p>
 <div class="table-box"><table class="odds"><thead><tr><th scope="col">{t('亲密度等级')}</th>{moods.map(mood=><th scope="col">{mood}</th>)}</tr></thead><tbody>{animals.odds.map((row,level)=><tr><th scope="row" class="num">{level}</th>{row.map(cell=><td>{odds(cell)}</td>)}</tr>)}</tbody></table></div></section>
 <section id="greenhouse"><h2>{t('温室委托要的品牌货')}</h2><p set:html={tHtml('林的“{group}”委托里有 {count} 组要品牌品质，交完才能建<a href="/guides/buildings/#greenhouse">温室</a>。',{group:localized(luxury),count:brandBundles.length})} />

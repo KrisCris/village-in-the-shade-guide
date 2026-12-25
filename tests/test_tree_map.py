@@ -52,7 +52,7 @@ def test_tree_sites_match_the_committed_guide_crop_ids_and_village_grid():
     def load(path):
         return json.loads((ROOT / path).read_text(encoding='utf-8'))
 
-    crops = {row['id']: row['numeric_id'] for row in load('data/generated/build-25640656/entities/crops.json')}
+    crops = {row['id']: row['numeric_id'] for row in load('data/generated/build-27130486/entities/crops.json')}
     trees = {crops[row['crop_id']] for row in load('data/sources/game-sap-trees.json')['trees']}
     sites = load('data/sources/game-tree-map.json')['sites']
     assert len(sites) == len({(site['x'], site['y']) for site in sites}) == 158

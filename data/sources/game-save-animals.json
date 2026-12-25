@@ -1,5 +1,5 @@
 {
-  "source": "livestock.dat; native love level 0x140114A60 tests feature11, divides by300/400, clamps at5",
+  "source": "livestock.dat; build 25640656 native love level 0x140114A60 tests feature11, divides by300/400, clamps at5",
   "animals": [
     {
       "id": 1,
@@ -327,15 +327,15 @@
     {
       "id": 10,
       "code": "LIVESTOCK_ID_LAMB",
-      "name": "小绵羊",
+      "name": "小羊",
       "nameTranslations": {
         "ja": "子ヒツジ",
         "en": "Lamb",
         "fr": "Agneau",
         "es": "Cordero",
-        "zh-TW": "小綿羊",
+        "zh-TW": "小羊",
         "ko": "새끼 양",
-        "zh-CN": "小绵羊"
+        "zh-CN": "小羊"
       },
       "houseType": 0,
       "features": [],
@@ -681,7 +681,7 @@
         "fr": "Poussin (Orange)",
         "es": "Polluelo (naranja)",
         "zh-TW": "彩色小雞／橘色",
-        "ko": "컬러 병아리/주황색",
+        "ko": "컬러 병아리/오렌지색",
         "zh-CN": "彩色小鸡／橘色"
       },
       "houseType": 1,
@@ -1144,5 +1144,5 @@
       ]
     }
   ],
-  "build_id": "25640656"
+  "build_id": "27130486"
 }
