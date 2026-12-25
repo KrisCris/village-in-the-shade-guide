@@ -162,6 +162,15 @@ export function buildCatalog(input: Record<string, unknown>, generatedAt = new D
     }
   }
 
+  for (const { crop_id, item_id } of sapTrees.trees) {
+    const tree = byId[crop_id];
+    if (!tree) continue;
+    for (const entity of [tree, byId[item_id]]) {
+      if (!entity) continue;
+      entity.guide_href = `/guides/tree-map/?tree=${tree.numeric_id}`;
+      entity.guide_label = t('查看树木地图');
+    }
+  }
   const itemIds = new Set(entities.filter((entity) => entity.kind === 'items').map((entity) => entity.id));
   for(const entity of entities.filter(e=>e.kind==='items')) {
     const markers=mapMarkers.markers.filter(m=>'item_numeric_id' in m&&m.item_numeric_id===entity.numeric_id);

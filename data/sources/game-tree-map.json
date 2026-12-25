@@ -1,0 +1,1364 @@
+{
+ "build_id": "27130486",
+ "source": "MAP_ID_OPENWORLD world pixels. Initial trees from cropsplacement.dat (main outdoor group only). Wild sites from all four seasonal YMWR heads and naturaloccurrence.dat, listing possible species.",
+ "sha256": {
+  "data/database/mapgroup.dat": "0c245cdb4d0a52344e34e4e836413f206f7cc83a3f070411a04ad994909895ae",
+  "data/database/map.dat": "c2abb88ba9ea9b425cd1225d41ff394a46cb009bf6854db7def640504cb18d31",
+  "data/database/crops.dat": "0281c81ae2b3cea77e48cc2cad58ce973de3c7c3bbcd503d558c0136c7c5b475",
+  "data/database/cropsplacement.dat": "4aac0cd936db644ee152d9d3596de94b2bc1dc8e5ac281849333fe37877b84ea",
+  "data/database/naturaloccurrence.dat": "a0dc2342264ca3b520d6c7bcd3004f8c4c6e4859fa7c15ccbbb3201deccc0023",
+  "data/map/map_0000_ver120_spr.ymwr.head": "9f18e6a96d496c24e84091ea93520917f9817c8da63241e640f5075ae343dbb1",
+  "data/map/map_0000_ver120_sum.ymwr.head": "fa193ee5bdfc830332601088dd5e449d5f91f1962848dce6ab8323d679b251e6",
+  "data/map/map_0000_ver120_aut.ymwr.head": "d2c4370217854c71e507781b8f65050647612fbbfd673acde228d87a4b3ce4bd",
+  "data/map/map_0000_ver120_win.ymwr.head": "b57211df28a686a1c629e3711a354f1e5a381cb9e9ef3776eadccab1066bf0a4"
+ },
+ "sites": [
+  {
+   "x": 11520,
+   "y": 20565,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10800,
+   "y": 20745,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10350,
+   "y": 20925,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10890,
+   "y": 20925,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11565,
+   "y": 20970,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10980,
+   "y": 21195,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11520,
+   "y": 21195,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9855,
+   "y": 21330,
+   "crops": [
+    1002
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11205,
+   "y": 21330,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12510,
+   "y": 21375,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10665,
+   "y": 21420,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11250,
+   "y": 21555,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9855,
+   "y": 21600,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11025,
+   "y": 21600,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9495,
+   "y": 21690,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10215,
+   "y": 21690,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9990,
+   "y": 21735,
+   "crops": [
+    1002
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11115,
+   "y": 21870,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11565,
+   "y": 21870,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9675,
+   "y": 21960,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9090,
+   "y": 22005,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9405,
+   "y": 22050,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10260,
+   "y": 22095,
+   "crops": [
+    1003
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9180,
+   "y": 22185,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9990,
+   "y": 22185,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9450,
+   "y": 22275,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10620,
+   "y": 22275,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10035,
+   "y": 22320,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9270,
+   "y": 22365,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10305,
+   "y": 22410,
+   "crops": [
+    1002
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9495,
+   "y": 22590,
+   "crops": [
+    1003
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9180,
+   "y": 22635,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9720,
+   "y": 22635,
+   "crops": [
+    1002
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 8865,
+   "y": 22680,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10305,
+   "y": 22680,
+   "crops": [
+    1003
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10575,
+   "y": 22680,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10890,
+   "y": 22725,
+   "crops": [
+    1002
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9270,
+   "y": 22905,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9540,
+   "y": 22905,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10080,
+   "y": 22905,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9045,
+   "y": 22950,
+   "crops": [
+    1003
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9855,
+   "y": 22950,
+   "crops": [
+    1003
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10440,
+   "y": 22995,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12645,
+   "y": 23040,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9765,
+   "y": 23220,
+   "crops": [
+    1002
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9540,
+   "y": 23265,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10035,
+   "y": 23400,
+   "crops": [
+    1002
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 14535,
+   "y": 23400,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12510,
+   "y": 23445,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 13545,
+   "y": 23490,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 14895,
+   "y": 23490,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 15210,
+   "y": 23535,
+   "crops": [
+    1002
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11295,
+   "y": 23580,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 15840,
+   "y": 23625,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 9855,
+   "y": 23670,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 14085,
+   "y": 23670,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11610,
+   "y": 23715,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 13725,
+   "y": 23760,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11070,
+   "y": 23805,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11385,
+   "y": 23850,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 13410,
+   "y": 23895,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 15120,
+   "y": 23895,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11880,
+   "y": 23985,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 14760,
+   "y": 23985,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10665,
+   "y": 24030,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11610,
+   "y": 24075,
+   "crops": [
+    1002
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10845,
+   "y": 24120,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11385,
+   "y": 24120,
+   "crops": [
+    1003
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 15300,
+   "y": 24165,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 15570,
+   "y": 24165,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11160,
+   "y": 24345,
+   "crops": [
+    1003
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11790,
+   "y": 24345,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12060,
+   "y": 24345,
+   "crops": [
+    1002
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12240,
+   "y": 24345,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10755,
+   "y": 24390,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11295,
+   "y": 24390,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 14715,
+   "y": 24390,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10215,
+   "y": 24480,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12105,
+   "y": 24570,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11880,
+   "y": 24615,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 15030,
+   "y": 24615,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11205,
+   "y": 24660,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11565,
+   "y": 24660,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10530,
+   "y": 24705,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12375,
+   "y": 24750,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10800,
+   "y": 24795,
+   "crops": [
+    1003
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11250,
+   "y": 24795,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12060,
+   "y": 24795,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12285,
+   "y": 24840,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11160,
+   "y": 24885,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12600,
+   "y": 24885,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11475,
+   "y": 24930,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11655,
+   "y": 24930,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12195,
+   "y": 25110,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11250,
+   "y": 25155,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11790,
+   "y": 25155,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 10935,
+   "y": 25200,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11430,
+   "y": 25335,
+   "crops": [
+    1004
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11160,
+   "y": 25425,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 12060,
+   "y": 25425,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11340,
+   "y": 25605,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11700,
+   "y": 25605,
+   "crops": [
+    1000
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 11610,
+   "y": 25875,
+   "crops": [
+    1001
+   ],
+   "source": "initial"
+  },
+  {
+   "x": 7740,
+   "y": 15435,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 7830,
+   "y": 15165,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 7965,
+   "y": 15480,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8055,
+   "y": 15750,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8145,
+   "y": 15120,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8370,
+   "y": 14985,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8370,
+   "y": 15255,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8370,
+   "y": 15615,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8460,
+   "y": 15435,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8595,
+   "y": 13500,
+   "crops": [
+    1004
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8640,
+   "y": 15075,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8685,
+   "y": 13680,
+   "crops": [
+    1004
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8730,
+   "y": 15345,
+   "crops": [
+    1600
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 8865,
+   "y": 12510,
+   "crops": [
+    1001,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 9180,
+   "y": 13725,
+   "crops": [
+    1004
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 9225,
+   "y": 12330,
+   "crops": [
+    1001,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 9450,
+   "y": 12285,
+   "crops": [
+    1001,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 9450,
+   "y": 15615,
+   "crops": [
+    1004,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 10170,
+   "y": 11025,
+   "crops": [
+    1004,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 10170,
+   "y": 13815,
+   "crops": [
+    1004
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 10215,
+   "y": 13410,
+   "crops": [
+    1004,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 10215,
+   "y": 14490,
+   "crops": [
+    1004,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 10305,
+   "y": 10710,
+   "crops": [
+    1004,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 10710,
+   "y": 14445,
+   "crops": [
+    1004,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 11295,
+   "y": 9900,
+   "crops": [
+    1001
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 11340,
+   "y": 10845,
+   "crops": [
+    1004
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 11430,
+   "y": 9675,
+   "crops": [
+    1001
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 11610,
+   "y": 13905,
+   "crops": [
+    1001
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 11700,
+   "y": 11115,
+   "crops": [
+    1004
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 11745,
+   "y": 14130,
+   "crops": [
+    1001
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 11790,
+   "y": 13725,
+   "crops": [
+    1004,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 11925,
+   "y": 17640,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 12015,
+   "y": 9720,
+   "crops": [
+    1001,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 12150,
+   "y": 17865,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 12195,
+   "y": 18090,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 12420,
+   "y": 13725,
+   "crops": [
+    1001
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 12690,
+   "y": 17955,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 12825,
+   "y": 17640,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 12915,
+   "y": 18180,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 13005,
+   "y": 17910,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 13050,
+   "y": 17055,
+   "crops": [
+    1001,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 13140,
+   "y": 16695,
+   "crops": [
+    1001,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 13140,
+   "y": 17685,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 13230,
+   "y": 17325,
+   "crops": [
+    1001,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 13320,
+   "y": 16515,
+   "crops": [
+    1001,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 13365,
+   "y": 17010,
+   "crops": [
+    1001,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 13995,
+   "y": 20340,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 14220,
+   "y": 20565,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 14355,
+   "y": 20790,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 18270,
+   "y": 23355,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 19080,
+   "y": 23085,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 19125,
+   "y": 23670,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 20430,
+   "y": 18135,
+   "crops": [
+    1004,
+    1003,
+    1002,
+    1000
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 20475,
+   "y": 19980,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  },
+  {
+   "x": 21420,
+   "y": 19215,
+   "crops": [
+    1003,
+    1000,
+    1002
+   ],
+   "source": "wild"
+  }
+ ]
+}
