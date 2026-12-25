@@ -21,28 +21,29 @@ class SnapshotDiff:
     localization_changed: tuple[EntityChange, ...]
 
 
-def _entities(root: Path) -> dict[str, tuple[str, dict[str, object]]]:
+def _entities(root: Path) -> dict[tuple[str, str], dict[str, object]]:
     result = {}
     for path in sorted((Path(root) / "entities").glob("*.json")):
         rows = json.loads(path.read_text(encoding="utf-8"))
         for row in rows:
-            result[row["id"]] = (path.stem, row)
+            # Fish and machines share their IDs with the corresponding items.
+            result[row["id"], path.stem] = row
     return result
 
 
 def diff_snapshots(before: Path, after: Path) -> SnapshotDiff:
     old = _entities(before)
     new = _entities(after)
-    added = tuple(sorted(new.keys() - old.keys()))
-    removed = tuple(sorted(old.keys() - new.keys()))
+    added = tuple(entity_id for entity_id, _ in sorted(new.keys() - old.keys()))
+    removed = tuple(entity_id for entity_id, _ in sorted(old.keys() - new.keys()))
     changed = []
     localization_changed = []
-    for entity_id in sorted(old.keys() & new.keys()):
-        old_collection, old_row = old[entity_id]
-        new_collection, new_row = new[entity_id]
-        if old_row == new_row and old_collection == new_collection:
+    for key in sorted(old.keys() & new.keys()):
+        old_row, new_row = old[key], new[key]
+        if old_row == new_row:
             continue
-        change = EntityChange(new_collection, entity_id, old_row, new_row)
+        entity_id, collection = key
+        change = EntityChange(collection, entity_id, old_row, new_row)
         old_without_name = {key: value for key, value in old_row.items() if key != "name"}
         new_without_name = {key: value for key, value in new_row.items() if key != "name"}
         if old_without_name == new_without_name:
