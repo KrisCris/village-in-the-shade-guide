@@ -43,7 +43,8 @@ def _fishing_place_names(fishing, items) -> dict[str, str]:
     for record, group in zip(items.records, _string_groups(items), strict=True):
         if not group or not group[0].startswith('ITEM_ID_FISHING_GHOST_FISH_') or len(group) <= description_index:
             continue
-        match = re.fullmatch(r'深夜時可於(.+?)釣魚處釣到。', group[description_index])
+        # Build 27130486 changed 釣魚處 to 釣魚點 in all six descriptions.
+        match = re.fullmatch(r'深夜時可於(.+?)釣魚[處點]釣到。', group[description_index])
         places = locations[_u32(record, 0)]
         if not match or len(places) != 1:
             continue
