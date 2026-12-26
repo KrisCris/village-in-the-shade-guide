@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TreeMap from '../../components/TreeMap';
+import { getI18n } from '../../i18n/server';
+import { getCatalog, entityUrl } from '../../data/repository';
+import { minimapImage } from '../../data/collectionMap';
+import type { Entity } from '../../data/types';
+import { WOOD_TREES } from '../../domain/dailySources';
+import { withBase } from '../../lib/sitePath';
+import trees from '../../../data/sources/game-sap-trees.json';
+import sites from '../../../data/sources/game-tree-map.json';
+import map from '../../../data/sources/game-map-markers.json';
+
+const { t, href, locale } = getI18n(Astro.url);
+const { entities, byId } = getCatalog(locale);
+const link = (entity: Entity) => ({
+  name: entity.name.zh_hans, href: href(entityUrl(entity)),
+  icon: entity.icon_path ? withBase(entity.icon_path) : undefined,
+});
+const species = trees.trees.map(({ crop_id, item_id }) => {
+  const tree = byId[crop_id], crop = Number(tree.numeric_id);
+  const woodId = Object.entries(WOOD_TREES).find(([, ids]) => ids.includes(crop))?.[0];
+  const wood = crop_id === 'CROPS_ID_OBJECT_BANBOO' ? byId.ITEM_ID_OBJECT_BAMBOO
+    : entities.find(e => e.kind === 'items' && e.numeric_id === Number(woodId))!;
+  return { crop, tree: link(tree), sap: link(byId[item_id]), wood: link(wood) };
+}).sort((a, b) => a.crop - b.crop);
+const title = t('村庄树木地图');
+const description = t('按树种找木材和树液，读取存档查看哪些树已经长成');
+---
+<BaseLayout title={title} description={description}>
+  <h1>{title}</h1>
+  <TreeMap client:only="react" locale={locale} species={species} image={withBase(minimapImage(locale))} projection={map.projection}>
+    <p slot="fallback" role="status">{t('正在载入地图…')}</p>
+  </TreeMap>
+  <p>{t('把树液采集器装在长成的树或竹子上，每 3 天收一次。')} <a href={href(entityUrl(byId.ITEM_ID_GIMMICK_SAP_EXTRACTOR))}>{byId.ITEM_ID_GIMMICK_SAP_EXTRACTOR.name.zh_hans} →</a></p>
+  <details class="sources">
+    <summary>{t('数据来源')}</summary>
+    <p>{t('树木位置取自游戏版本 {build}。开局位置见 cropsplacement.dat，野外生长点和可出现的树种见四季村庄地图与 naturaloccurrence.dat。', { build: sites.build_id })}</p>
+  </details>
+</BaseLayout>

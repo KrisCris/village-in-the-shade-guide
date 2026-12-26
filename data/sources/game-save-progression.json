@@ -17386,7 +17386,7 @@
     {
       "flag": 80105,
       "category": "手作配方",
-      "name": "小型图画／棕",
+      "name": "小幅画作／棕",
       "itemId": 470020,
       "nameTranslations": {
         "ja": "小さい絵画/茶",
@@ -17395,7 +17395,7 @@
         "es": "Cuadro pequeño (marrón)",
         "zh-TW": "小型圖畫／咖啡",
         "ko": "작은 그림/갈색",
-        "zh-CN": "小型图画／棕"
+        "zh-CN": "小幅画作／棕"
       }
     },
     {
@@ -17416,7 +17416,7 @@
     {
       "flag": 80232,
       "category": "手作配方",
-      "name": "花圈／棕",
+      "name": "壁挂花环／棕",
       "itemId": 470040,
       "nameTranslations": {
         "ja": "リース/茶",
@@ -17425,13 +17425,13 @@
         "es": "Corona de flores (marrón)",
         "zh-TW": "花圈／咖啡",
         "ko": "화환/갈색",
-        "zh-CN": "花圈／棕"
+        "zh-CN": "壁挂花环／棕"
       }
     },
     {
       "flag": 80233,
       "category": "手作配方",
-      "name": "横幅图画／棕",
+      "name": "横幅画作／棕",
       "itemId": 472020,
       "nameTranslations": {
         "ja": "横長の絵画/茶",
@@ -17440,7 +17440,7 @@
         "es": "Cuadro apaisado (marrón)",
         "zh-TW": "橫幅圖畫／咖啡",
         "ko": "가로로 긴 그림/갈색",
-        "zh-CN": "横幅图画／棕"
+        "zh-CN": "横幅画作／棕"
       }
     },
     {
@@ -18136,7 +18136,7 @@
     {
       "flag": 85030,
       "category": "料理配方",
-      "name": "青椒镶肉",
+      "name": "青椒酿肉",
       "itemId": 60300,
       "nameTranslations": {
         "ja": "ピーマンの肉詰め",
@@ -18145,7 +18145,7 @@
         "es": "Pimientos rellenos",
         "zh-TW": "青椒鑲肉",
         "ko": "다진 고기를 넣은 피망 구이",
-        "zh-CN": "青椒镶肉"
+        "zh-CN": "青椒酿肉"
       }
     },
     {
@@ -18245,7 +18245,7 @@
       "itemId": 60370,
       "nameTranslations": {
         "ja": "肉と野菜の串焼き",
-        "en": "Meat 'n' Veggie Kabobs",
+        "en": "Meat 'n' Veggie Kebabs",
         "fr": "Brochettes grillées",
         "es": "Brochetas de carne y verdura",
         "zh-TW": "綜合串燒",
@@ -18631,7 +18631,7 @@
     {
       "flag": 85063,
       "category": "料理配方",
-      "name": "热沾酱沙拉",
+      "name": "热蘸酱沙拉",
       "itemId": 60630,
       "nameTranslations": {
         "ja": "バーニャカウダ",
@@ -18640,7 +18640,7 @@
         "es": "Bagna cauda",
         "zh-TW": "熱沾醬沙拉",
         "ko": "바냐 카우다",
-        "zh-CN": "热沾酱沙拉"
+        "zh-CN": "热蘸酱沙拉"
       }
     },
     {
@@ -18736,7 +18736,7 @@
     {
       "flag": 85070,
       "category": "料理配方",
-      "name": "年糕汤",
+      "name": "杂煮",
       "itemId": 60700,
       "nameTranslations": {
         "ja": "お雑煮",
@@ -18745,7 +18745,7 @@
         "es": "Zoni",
         "zh-TW": "年糕湯",
         "ko": "오조니",
-        "zh-CN": "年糕汤"
+        "zh-CN": "杂煮"
       }
     },
     {
@@ -18856,7 +18856,7 @@
     {
       "flag": 85078,
       "category": "料理配方",
-      "name": "梦幻甜瓜",
+      "name": "梦幻蜜瓜",
       "itemId": 62040,
       "nameTranslations": {
         "ja": "夢いっぱいメロン",
@@ -18865,7 +18865,7 @@
         "es": "Melón de ensueño",
         "zh-TW": "夢幻甜瓜",
         "ko": "꿈 가득 멜론",
-        "zh-CN": "梦幻甜瓜"
+        "zh-CN": "梦幻蜜瓜"
       }
     },
     {
@@ -18976,7 +18976,7 @@
     {
       "flag": 85086,
       "category": "料理配方",
-      "name": "葡萄塔",
+      "name": "葡萄挞",
       "itemId": 62120,
       "nameTranslations": {
         "ja": "ブドウのタルト",
@@ -18985,7 +18985,7 @@
         "es": "Tarta de uvas",
         "zh-TW": "葡萄塔",
         "ko": "포도 타르트",
-        "zh-CN": "葡萄塔"
+        "zh-CN": "葡萄挞"
       }
     },
     {
@@ -19036,7 +19036,7 @@
     {
       "flag": 85090,
       "category": "料理配方",
-      "name": "综合巧克力",
+      "name": "巧克力礼盒",
       "itemId": 62160,
       "nameTranslations": {
         "ja": "チョコレートアソート",
@@ -19045,7 +19045,7 @@
         "es": "Surtido de chocolates",
         "zh-TW": "綜合巧克力",
         "ko": "초콜릿 모음",
-        "zh-CN": "综合巧克力"
+        "zh-CN": "巧克力礼盒"
       }
     },
     {
@@ -19126,7 +19126,7 @@
     {
       "flag": 85096,
       "category": "料理配方",
-      "name": "茶香冰激凌",
+      "name": "茶香冰淇淋",
       "itemId": 62220,
       "nameTranslations": {
         "ja": "お茶アイス",
@@ -19135,7 +19135,7 @@
         "es": "Helado de té",
         "zh-TW": "茶香冰淇淋",
         "ko": "녹차 아이스크림",
-        "zh-CN": "茶香冰激凌"
+        "zh-CN": "茶香冰淇淋"
       }
     },
     {
@@ -19171,22 +19171,22 @@
     {
       "flag": 85099,
       "category": "料理配方",
-      "name": "下午茶套组",
+      "name": "下午茶套餐",
       "itemId": 62250,
       "nameTranslations": {
         "ja": "ティーセット",
-        "en": "Tea Set",
-        "fr": "Service à thé",
+        "en": "Afternoon Tea",
+        "fr": "Set à thé",
         "es": "Set de té",
         "zh-TW": "下午茶套組",
         "ko": "티 세트",
-        "zh-CN": "下午茶套组"
+        "zh-CN": "下午茶套餐"
       }
     },
     {
       "flag": 85100,
       "category": "料理配方",
-      "name": "绿茶套组",
+      "name": "绿茶套餐",
       "itemId": 62260,
       "nameTranslations": {
         "ja": "緑茶セット",
@@ -19195,13 +19195,13 @@
         "es": "Set de té verde",
         "zh-TW": "綠茶套組",
         "ko": "녹차 세트",
-        "zh-CN": "绿茶套组"
+        "zh-CN": "绿茶套餐"
       }
     },
     {
       "flag": 85101,
       "category": "料理配方",
-      "name": "乌龙茶套组",
+      "name": "乌龙茶套餐",
       "itemId": 62270,
       "nameTranslations": {
         "ja": "烏龍茶セット",
@@ -19210,13 +19210,13 @@
         "es": "Set de té oolong",
         "zh-TW": "烏龍茶套組",
         "ko": "우롱차 세트",
-        "zh-CN": "乌龙茶套组"
+        "zh-CN": "乌龙茶套餐"
       }
     },
     {
       "flag": 85102,
       "category": "料理配方",
-      "name": "焙茶套组",
+      "name": "焙茶套餐",
       "itemId": 62280,
       "nameTranslations": {
         "ja": "ほうじ茶セット",
@@ -19225,13 +19225,13 @@
         "es": "Set de té verde tostado",
         "zh-TW": "焙茶套組",
         "ko": "호지차 세트",
-        "zh-CN": "焙茶套组"
+        "zh-CN": "焙茶套餐"
       }
     },
     {
       "flag": 85103,
       "category": "料理配方",
-      "name": "抹茶套组",
+      "name": "抹茶套餐",
       "itemId": 62290,
       "nameTranslations": {
         "ja": "抹茶セット",
@@ -19240,13 +19240,13 @@
         "es": "Set de té matcha",
         "zh-TW": "抹茶套組",
         "ko": "말차 세트",
-        "zh-CN": "抹茶套组"
+        "zh-CN": "抹茶套餐"
       }
     },
     {
       "flag": 85104,
       "category": "料理配方",
-      "name": "综合果汁",
+      "name": "混合果汁",
       "itemId": 62300,
       "nameTranslations": {
         "ja": "ミックスジュース",
@@ -19255,7 +19255,7 @@
         "es": "Zumo de frutas",
         "zh-TW": "綜合果汁",
         "ko": "믹스 주스",
-        "zh-CN": "综合果汁"
+        "zh-CN": "混合果汁"
       }
     },
     {
@@ -19572,20 +19572,20 @@
       "id": 20000301,
       "nodeId": 29,
       "flag": 6207,
-      "name": "野草采取术",
+      "name": "野生植物采取术",
       "description": "有25%的概率可采集到2个采集物",
       "nameTranslations": {
         "ja": "野草の採取術",
         "en": "Foraging Finesse",
         "fr": "Technique de cueillette",
         "es": "Recolección de plantas silvestres",
-        "zh-TW": "野草採取術",
+        "zh-TW": "野生植物採取術",
         "ko": "들풀 채집술",
-        "zh-CN": "野草采取术"
+        "zh-CN": "野生植物采取术"
       },
       "descriptionTranslations": {
         "ja": "採取物が２５％の確率で２個採取できる",
-        "en": "25% to forage two items instead of one",
+        "en": "25% chance to forage two items instead of one",
         "fr": "25 % de chance d’obtenir 2 objets lors de la cueillette.",
         "es": "Aumenta un 25 % la probabilidad de obtener 2 unidades.",
         "zh-TW": "有25%的機率可採集到2個採集物",
@@ -20332,5 +20332,5 @@
       ]
     }
   ],
-  "build_id": "25640656"
+  "build_id": "27130486"
 }

@@ -44,7 +44,7 @@ describe('cooking data', () => {
     expect(catalog.byId.STORE_SALE_ID_RESTAURANT_0001).toMatchObject({ location: '茶碗亭', menu_venue: 'restaurant' });
     expect(catalog.byId.STORE_SALE_ID_RESTAURANT_0117).toMatchObject({ location: '庙会', menu_venue: 'festival', conditions: ['夏 15 日 16:00～20:00'] });
     expect(menuEntry('ITEM_ID_COOKING_117')).toMatchObject({ venue: 'festival', price: 700 });
-    expect(catalog.byId.COOKING_ID_003.recipe_source_label).toBe('委托：帮忙六角');
+    expect(catalog.byId.COOKING_ID_003.recipe_source_label).toBe('委托：六角的委托');
     expect(catalog.byId.COOKING_ID_001.searchText).toContain('茶碗亭');
   });
 });

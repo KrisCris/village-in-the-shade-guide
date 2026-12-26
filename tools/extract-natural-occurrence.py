@@ -19,7 +19,7 @@ from honogurashi_extractor.probe import _string_groups
 from honogurashi_extractor.table import read_table
 
 ROOT = Path(__file__).resolve().parents[1]
-SNAPSHOT = ROOT / 'data/generated/build-25640656/entities'
+SNAPSHOT = ROOT / 'data/generated/build-27130486/entities'
 # Picking a wild plant or catching an insect (cropsharvest.dat actions); the buried coin is dug up.
 PICK_ACTIONS = (1010, 1070)
 
@@ -67,7 +67,7 @@ def main():
         if seasons.setdefault(row['item_id'], row['season']) != row['season']:
             raise ValueError(f'{row["item_id"]} grows in more than one season')
     output = {
-        'build_id': '25640656',
+        'build_id': '27130486',
         'source': 'naturaloccurrence.dat spawn groups NATURAL_GROUP_HARVEST_00_00–04_02; picked items from cropsharvest.dat',
         'groups': groups,
     }

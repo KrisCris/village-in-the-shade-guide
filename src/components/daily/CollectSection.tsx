@@ -62,6 +62,7 @@ export default function CollectSection({ plan, names, name, onMap }: {
 
   return <Section id="daily-collect" icon="book" title={tr('今日可收集')}
     summary={total ? tr('图鉴里还没有或交付还缺、今天拿得到的有 {count} 种。', { count: total }) : tr('今天拿得到的东西都已登记，交付也不缺。')}>
+    <p className="daily-note"><a href={pageHref('/guides/tree-map/')}>{tr('村庄树木地图')}</a></p>
     {plan.spots.length > 0 && <>
       <h3 className="daily-sub-head">{tr('钓鱼')}</h3>
       <ul className="daily-spot-grid">{plan.spots.map(spotCard)}</ul>

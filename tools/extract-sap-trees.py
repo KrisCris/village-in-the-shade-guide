@@ -15,7 +15,7 @@ from honogurashi_extractor.probe import _string_groups
 from honogurashi_extractor.table import read_table
 
 ROOT = Path(__file__).resolve().parents[1]
-SNAPSHOT = ROOT / 'data/generated/build-25640656/entities'
+SNAPSHOT = ROOT / 'data/generated/build-27130486/entities'
 EXTRACTOR = 'ITEM_ID_GIMMICK_SAP_EXTRACTOR'
 
 
@@ -39,7 +39,7 @@ def main():
     if sorted(tree['item_id'] for tree in trees) != sorted(recipe['output']['item_id'] for recipe in recipes):
         raise ValueError('Sap trees and sap extractor recipes name different items')
     output = {
-        'build_id': '25640656',
+        'build_id': '27130486',
         'source': 'crops.dat u64 24 bytes before each record end; checked against the ITEM_ID_GIMMICK_SAP_EXTRACTOR recipes in gimmickprocess.dat',
         'trees': sorted(trees, key=lambda tree: tree['crop_id']),
     }

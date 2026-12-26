@@ -61,16 +61,25 @@ export function calculateProcessProfit(input: {
   };
 }
 
-export function calculateCropProfit(input: { seedCost: number; harvestValue: number; harvests?: number; growthDays?: number | null; regrowDays?: number | null; seasonDays?: number }): ProfitResult {
-  const seasonDays = input.seasonDays ?? 28;
-  const fittedHarvests = input.growthDays
-    ? input.regrowDays
-      ? 1 + Math.max(0, Math.floor((seasonDays - input.growthDays) / input.regrowDays))
-      : Math.max(1, Math.floor(seasonDays / input.growthDays))
-    : 1;
-  const harvests = input.growthDays && input.growthDays > seasonDays ? 0 : Math.max(0, input.harvests ?? fittedHarvests);
+/** One plot, replanted after each harvest unless it regrows. Include the first
+ * harvest of a slow crop in its return, even when it pays out next season. */
+export function cropSchedule(growthDays: number, regrowDays: number, seasonDays: number) {
+  const regrows = regrowDays > 0;
+  const interval = regrows ? regrowDays : growthDays;
+  const inSeason = growthDays > 0 ? Math.max(0, 1 + Math.floor((seasonDays - growthDays) / interval)) : 0;
+  return { regrows, interval, inSeason, count: Math.max(1, inSeason) };
+}
+
+export function calculateCropProfit(input: { seedCost: number; harvestValue: number; harvests?: number; growthDays?: number | null; regrowDays?: number | null; seasonDays?: number }) {
+  const growth = input.growthDays ?? 0;
+  const schedule = cropSchedule(growth, input.regrowDays ?? 0, input.seasonDays ?? 28);
+  const harvests = Math.max(0, input.harvests ?? schedule.count);
+  const durationDays = growth > 0 && harvests > 0 ? growth + (harvests - 1) * schedule.interval : null;
   const outputValue = input.harvestValue * harvests;
-  const inputCost = input.seedCost * (input.regrowDays ? 1 : Math.max(1, harvests));
+  const cost = (count: number) => input.seedCost * (schedule.regrows ? 1 : Math.max(1, count));
+  const inputCost = cost(harvests);
   const net = outputValue - inputCost;
-  return { inputCost, outputValue, net, durationDays: input.growthDays ?? null, perDay: input.growthDays ? net / seasonDays : null, harvests };
+  const seasonHarvests = Math.min(harvests, schedule.inSeason);
+  const seasonNet = input.harvestValue * seasonHarvests - cost(seasonHarvests);
+  return { inputCost, outputValue, net, durationDays, perDay: durationDays ? net / durationDays : null, harvests, seasonHarvests, seasonNet };
 }

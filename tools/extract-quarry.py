@@ -49,7 +49,7 @@ from honogurashi_extractor.localization import localized_block
 ns = runpy.run_path('tools/inspect-lua54.py')
 read_chunk, OPS = ns['read_chunk'], ns['OPS']
 archive = FafullfsArchive.open(game_dir(__doc__) / 'data.dat')
-items = {item['numeric_id']: item['id'] for item in json.loads(Path('data/generated/build-25640656/entities/items.json').read_text(encoding='utf-8')) if item.get('numeric_id')}
+items = {item['numeric_id']: item['id'] for item in json.loads(Path('data/generated/build-27130486/entities/items.json').read_text(encoding='utf-8')) if item.get('numeric_id')}
 item_ids = set(items.values())
 
 # map.dat: id → layout key such as 3301_dg01 (the YMWR file stem) and its Japanese label.
@@ -135,6 +135,6 @@ if missing:
     raise SystemExit(f'rocks without drop rolls: {sorted(missing)}')
 
 Path('data/sources/game-quarry.json').write_text(json.dumps(dict(
-    source='dungeon.dat + map.dat + cropsharvest.dat + crops.dat + event_dungeon_floor_entry (build 25640656)',
+    source='dungeon.dat + map.dat + cropsharvest.dat + crops.dat + event_dungeon_floor_entry (build 27130486)',
     floors=floors, rooms=rooms, rewards=rewards, rocks={str(k): v for k, v in sorted(rocks.items())}), ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 print(f'quarry: {len(floors)} floors, {len(rooms)} special rooms, {len(rewards)} rewards, {len(rocks)} rock types, {len(used_maps)} layouts')

@@ -1,5 +1,5 @@
 {
-  "source": "Steam build 25640656: event.dat, string.dat, gamedefine.dat, logtext.dat; scripts common.lub (isBeforeFestival), event_check_late_night.lub; village.exe 0x140106930 (weekday), 0x14029ac30 (gift limits)",
+  "source": "Steam build 27130486: event.dat, string.dat, gamedefine.dat, logtext.dat; scripts common.lub (isBeforeFestival), event_check_late_night.lub; build 25640656 village.exe 0x140106930 (weekday), 0x14029ac30 (gift limits)",
   "days_per_season": 28,
   "week": {
     "first_day_weekday": 0,
@@ -111,7 +111,7 @@
         "fr": "Jour de fête",
         "es": "Festival",
         "zh-TW": "廟會日",
-        "ko": "노점 축제",
+        "ko": "축제",
         "zh-CN": "庙会日"
       }
     },

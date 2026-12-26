@@ -46,6 +46,7 @@ export const guideGroups: Array<{id: string; label: string; guides: GuideLink[]}
   ]},
   {id: 'gathering', label: msg('钓鱼、采石与狩猎'), guides: [
     {title: msg('四季钓点与留货'), label: msg('四季钓点'), description: msg('每个钓点各时段的鱼、上钩概率和交付要留的鱼'), href: '/guides/fishing-spots/', icon: 'FISH'},
+    {title: msg('村庄树木地图'), description: msg('按树种找木材和树液，读取存档查看哪些树已经长成'), href: '/guides/tree-map/', icon: 'ITEM_ID_GIMMICK_SAP_EXTRACTOR'},
     {title: msg('采石场掉落分布'), description: msg('每层石头掉什么、概率多少'), href: '/guides/quarry/', icon: 'ORE'},
     {title: msg('狩猎执照与材料'), label: msg('狩猎'), description: msg('执照预算、狩猎证明报酬和狩猎工具'), href: '/guides/hunting-plan/', icon: 'HUNTING_LICENSE'},
   ]},

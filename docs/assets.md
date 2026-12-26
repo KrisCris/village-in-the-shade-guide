@@ -8,7 +8,7 @@
 
 | 路径 | 内容 | 来源 |
 | --- | --- | --- |
-| `public/icons/generated/items/` | 物品图标（鱼和配方按物品 ID 复用） | 构建 `25640656` 的物品表 → 图标表 → 纹理引用，按坐标裁切 |
+| `public/icons/generated/items/` | 物品图标（鱼和配方按物品 ID 复用） | 构建 `27130486` 的物品表 → 图标表 → 纹理引用，按坐标裁切 |
 | `public/icons/generated/livestock/` | 家畜图标 | 游戏原生家畜图标 |
 | `public/icons/generated/ui/` | 星级、好感心形、体力等界面图标 | `tools/extract-save-editor-icons.py`，裁切坐标见目录内 `sources.json` |
 | `public/icons/fallback/` | 缺图时的兜底图形 | 作者绘制，不代表物品实际外观 |

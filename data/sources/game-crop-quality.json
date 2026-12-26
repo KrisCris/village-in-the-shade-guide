@@ -1,6 +1,6 @@
 {
-  "source": "Steam build 25640656 gamedefine.dat, item.dat tagID@24 / needValue@28, fertilizer.dat rate@16, gameflag.dat; village.exe for the rules",
-  "build": "25640656",
+  "source": "Steam build 27130486 gamedefine.dat, item.dat tagID@24 / needValue@28, fertilizer.dat rate@16, gameflag.dat; build 25640656 village.exe for the rules",
+  "build": "27130486",
   "harvest_count_rates": {
     "copper": 0.1,
     "silver": 0.4,

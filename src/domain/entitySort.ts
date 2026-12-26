@@ -50,6 +50,8 @@ export function entityMetrics(row: Entity, quality: Quality, prices: PriceIndex 
   const buy = typeof row.buy_price === 'number' ? row.buy_price : null;
   const sell = qualityPrice(row.sell_price, row.quality_eligible === true, quality)?.value ?? null;
   if (row.kind === 'crops' && buy != null && sell != null) {
+    // Shrubs and fruit trees need the planner's bearing-season assumptions.
+    if (row.perennial) return { buy, sell, profit: null };
     const result = calculateCropProfit({
       seedCost: buy,
       harvestValue: sell * Number(row.harvest_quantity ?? 1),

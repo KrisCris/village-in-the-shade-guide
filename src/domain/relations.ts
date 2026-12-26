@@ -39,7 +39,7 @@ export type RelationGroup = {
 };
 
 export type EntityFact = { label: string; value: string; price?: boolean };
-export type EntityProfitModel = { inputCost: string; outputValue: string; net: string; perDay: string; harvests?: number };
+export type EntityProfitModel = { inputCost: string; outputValue: string; net: string; perDay: string; harvests?: number; durationDays?: number };
 export type EntityDetailModel = {
   entity: Entity;
   quality: Quality;
@@ -523,7 +523,7 @@ export function buildEntityDetailModel(entity: Entity, catalog: Catalog, quality
     outputValue: numberText(result.outputValue, outputEstimated),
     net: numberText(result.net, inputEstimated || outputEstimated),
     perDay: result.perDay == null ? t('数据不足') : numberText(result.perDay, inputEstimated || outputEstimated),
-    ...(result.harvests ? { harvests: result.harvests } : {}),
+    ...(result.harvests && result.durationDays ? { harvests: result.harvests, durationDays: result.durationDays } : {}),
   } : null;
   const places = (entity.locations ?? []) as Array<{ location_id: string; name: { zh_hans: string; ja?: string } }>;
   const locations = places.flatMap((location) => {

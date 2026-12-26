@@ -1,6 +1,6 @@
 {
   "source": "gamedefine.dat",
-  "build": "25640656",
+  "build": "27130486",
   "constants": {
     "MONEY_MAX": {
       "value": 99999999,

@@ -31,7 +31,7 @@ export default function CropPlanner({entities}: {entities:Entity[]}) {
   // Clicking the sorted column flips it; a new column starts from its best value.
   const sortBy=(key:PlannerSortKey)=>{if(key===sort)setDirection(direction==='asc'?'desc':'asc');else{setSort(key);setDirection(firstDirection(key));}};
   const [selected,setSelected]=useState<Entity|null>(null);
-  const catalog=useMemo<Catalog>(()=>({buildId:'25640656',generatedAt:'',entities,byId:Object.fromEntries(entities.filter(e=>e.kind==='items').map(e=>[e.id,e])),counts:{}}),[entities]);
+  const catalog=useMemo<Catalog>(()=>({buildId:'27130486',generatedAt:'',entities,byId:Object.fromEntries(entities.filter(e=>e.kind==='items').map(e=>[e.id,e])),counts:{}}),[entities]);
   const seasonal=useMemo(()=>entities.filter(e=>e.kind==='crops' && listedIn(e,season)),[entities,season]);
   const availability=useMemo(()=>new Map(seasonal.map(crop=>[crop.id,seedAvailability(crop,entities,year,season)])),[seasonal,entities,year,season]);
   const candidates=useMemo(()=>seasonal.filter(crop=>ownedSeeds||availability.get(crop.id)?.available),[seasonal,ownedSeeds,availability]);
@@ -76,7 +76,7 @@ export default function CropPlanner({entities}: {entities:Entity[]}) {
     {!ownedSeeds&&<p className="planner-note">{t('已按年份与出售季节排除 {count} 种不在商店开放范围内的作物；出货、品评会等额外条件仍需满足。已有库存或从其他途径拿到种子时，切换“已有种子”。',{count:seasonal.length-candidates.length})}</p>}
     <details className="planner-method"><summary>{t('计算方式')}</summary>
       <p>{t('日净收益 = 整批净收益 ÷ 从种下到全部卖完的天数，生长、排队加工和出售都算在内。每颗种子净收益 = 整批净收益 ÷ 播种次数。')}</p>
-      <p>{t('按 28 天计算。每次播种扣除种子费用，不重复扣除原料售价。不足一批的余料月底直接出售；排队中和加工中的库存不计入当月净收入。整批收益包含月底后售出的产品。未计肥料、机器购置和体力消耗。')}</p>
+      <p>{t('当月净收入只算前 28 天。稻米等跨季才成熟的作物，当月只扣种子费，整批收益计入首次收成。每次播种扣一次种子费，不重复扣除原料售价。不足一批的余料月底直接出售，排队中和加工中的库存不计入当月净收入。整批收益包含月底后售出的产品。未计肥料、机器购置和体力消耗。')}</p>
       <p>{t('价格按当前品质计算，未叠加祠堂出货术等售价加成。')}</p>
       <p>{t('果树和茶树、桑树种下后一直留在地里，只在结果季收获，天数从结果季第一天算起。日净收益扣除了树苗钱；之后的结果季不用再买苗，“不含树苗”标的是那时的日净收益。果树长成后每天结 1 个果，最多挂 3 个，按挂满就摇计算；茶树和桑树收一次后要再长 2 天。桑树每次同时收桑叶和桑葚各 2 个，加工桑叶时桑葚直接出售。第一年春天来不及提前种，按月初种下、长成后再收计算。香蕉树、可可树和芒果树只能种在温室里，四季都结果，所以每季都列出。果树之间要留两格空地，实际占地不止 1 格。')}</p>
       <p>{t('当前比较单一作物直接加工的方案。收获量或生长时间未确认的作物不参与排名；需要多种原料或多级加工的链条尚未计入。排行展示的是产能与成本比较，种子与机械仍需先满足各自解锁条件。')}</p>

@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import quality from '../../data/sources/game-crop-quality.json';
 import unlocks from '../../data/sources/game-save-unlocks.json';
 
-const items: Array<{ id: string; numeric_id: number; category_id: string }> = JSON.parse(readFileSync('data/generated/build-25640656/entities/items.json', 'utf8'));
+const items: Array<{ id: string; numeric_id: number; category_id: string }> = JSON.parse(readFileSync('data/generated/build-27130486/entities/items.json', 'utf8'));
 const byId = new Map(items.map(item => [item.id, item]));
 const seedOf = (id: string) => quality.seeds.filter(seed => seed.harvest_item_ids.includes(id));
 

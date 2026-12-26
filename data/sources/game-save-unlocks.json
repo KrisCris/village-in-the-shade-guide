@@ -1200,20 +1200,20 @@
         2,
         0
       ],
-      "name": "野草采取术",
+      "name": "野生植物采取术",
       "description": "有25%的概率可采集到2个采集物",
       "nameTranslations": {
         "ja": "野草の採取術",
         "en": "Foraging Finesse",
         "fr": "Technique de cueillette",
         "es": "Recolección de plantas silvestres",
-        "zh-TW": "野草採取術",
+        "zh-TW": "野生植物採取術",
         "ko": "들풀 채집술",
-        "zh-CN": "野草采取术"
+        "zh-CN": "野生植物采取术"
       },
       "descriptionTranslations": {
         "ja": "採取物が２５％の確率で２個採取できる",
-        "en": "25% to forage two items instead of one",
+        "en": "25% chance to forage two items instead of one",
         "fr": "25 % de chance d’obtenir 2 objets lors de la cueillette.",
         "es": "Aumenta un 25 % la probabilidad de obtener 2 unidades.",
         "zh-TW": "有25%的機率可採集到2個採集物",
@@ -1326,8 +1326,8 @@
         2,
         0
       ],
-      "name": "美乃滋加工机／改",
-      "description": "解锁“美乃滋加工机／改”的制作方式",
+      "name": "蛋黄酱加工机／改",
+      "description": "解锁“蛋黄酱加工机／改”的制作方式",
       "nameTranslations": {
         "ja": "マヨネーズ加工機／改",
         "en": "Mayo Processor Mk II",
@@ -1335,7 +1335,7 @@
         "es": "Máquina de procesado de mayonesa II",
         "zh-TW": "美乃滋加工機／改",
         "ko": "마요네즈 가공기/개량판",
-        "zh-CN": "美乃滋加工机／改"
+        "zh-CN": "蛋黄酱加工机／改"
       },
       "descriptionTranslations": {
         "ja": "「マヨネーズ加工機/改」の作り方を覚える",
@@ -1344,7 +1344,7 @@
         "es": "Aprendes a fabricar \"Máquina de procesado de mayonesa II\".",
         "zh-TW": "解鎖「美乃滋加工機／改」的製作方式",
         "ko": "「마요네즈 가공기/개량판」 제작법을 습득한다.",
-        "zh-CN": "解锁“美乃滋加工机／改”的制作方式"
+        "zh-CN": "解锁“蛋黄酱加工机／改”的制作方式"
       }
     },
     {
@@ -1667,7 +1667,7 @@
       "description": "解锁“优质鱼饵”的制作方式",
       "nameTranslations": {
         "ja": "良質な撒き餌",
-        "en": "Deluxe Fishing Bait",
+        "en": "Deluxe Fish Bait",
         "fr": "Appât de qualité +",
         "es": "Engodo prémium",
         "zh-TW": "優質魚餌",
@@ -1676,7 +1676,7 @@
       },
       "descriptionTranslations": {
         "ja": "「良質な撒き餌」の作り方を覚える",
-        "en": "Learn to make Deluxe Fishing Bait",
+        "en": "Learn to make Deluxe Fish Bait",
         "fr": "Permet de fabriquer un appât de qualité +.",
         "es": "Aprendes a fabricar \"Engodo prémium\".",
         "zh-TW": "解鎖「優質魚餌」的製作方式",
@@ -2935,7 +2935,7 @@
       "description": "解锁“白色鱼饵”的制作方式",
       "nameTranslations": {
         "ja": "白い撒き餌",
-        "en": "White Fishing Bait",
+        "en": "White Fish Bait",
         "fr": "Appât blanc",
         "es": "Engodo blanco",
         "zh-TW": "白色魚餌",
@@ -2944,7 +2944,7 @@
       },
       "descriptionTranslations": {
         "ja": "「白い撒き餌」の作り方を覚える",
-        "en": "Learn to make White Fishing Bait",
+        "en": "Learn to make White Fish Bait",
         "fr": "Permet de fabriquer un appât blanc.",
         "es": "Aprendes a fabricar \"Engodo blanco\".",
         "zh-TW": "解鎖「白色魚餌」的製作方式",
@@ -3377,15 +3377,15 @@
   "groups": [
     {
       "id": 12,
-      "name": "协助林",
+      "name": "林的委托",
       "nameTranslations": {
         "ja": "リンのお手伝い",
         "en": "Rin's Errand",
         "fr": "Coup de main à Rin",
         "es": "Ayudar a Rin",
-        "zh-TW": "協助林",
+        "zh-TW": "林的委託",
         "ko": "린의 심부름",
-        "zh-CN": "协助林"
+        "zh-CN": "林的委托"
       },
       "bundles": [
         40,
@@ -4233,15 +4233,15 @@
     },
     {
       "id": 61,
-      "name": "家畜毛",
+      "name": "家畜的毛",
       "nameTranslations": {
         "ja": "家畜の毛",
         "en": "Animal Fibers",
         "fr": "Fourrures",
         "es": "Pelaje animal",
-        "zh-TW": "家畜毛",
+        "zh-TW": "家畜的毛",
         "ko": "가축의 털",
-        "zh-CN": "家畜毛"
+        "zh-CN": "家畜的毛"
       },
       "items": [
         {
@@ -4265,15 +4265,15 @@
     },
     {
       "id": 62,
-      "name": "家畜肉",
+      "name": "家畜的肉",
       "nameTranslations": {
         "ja": "家畜の肉",
         "en": "Animal Meats",
         "fr": "Viandes",
         "es": "Carne animal",
-        "zh-TW": "家畜肉",
+        "zh-TW": "家畜的肉",
         "ko": "가축의 고기",
-        "zh-CN": "家畜肉"
+        "zh-CN": "家畜的肉"
       },
       "items": [
         {
@@ -4543,7 +4543,7 @@
     },
     {
       "id": 71,
-      "name": "高质量作物",
+      "name": "高品质作物",
       "nameTranslations": {
         "ja": "高品質の作物",
         "en": "High-Quality Crops",
@@ -4551,7 +4551,7 @@
         "es": "Cultivos de calidad",
         "zh-TW": "高品質作物",
         "ko": "고품질의 작물",
-        "zh-CN": "高质量作物"
+        "zh-CN": "高品质作物"
       },
       "items": [
         {
@@ -4575,7 +4575,7 @@
     },
     {
       "id": 72,
-      "name": "高质量畜产品",
+      "name": "高品质畜产品",
       "nameTranslations": {
         "ja": "高品質の畜産品",
         "en": "High-Quality Animal Products",
@@ -4583,7 +4583,7 @@
         "es": "P. pecuarios de calidad",
         "zh-TW": "高品質畜產品",
         "ko": "고품질의 축산품",
-        "zh-CN": "高质量畜产品"
+        "zh-CN": "高品质畜产品"
       },
       "items": [
         {
@@ -4607,15 +4607,15 @@
     },
     {
       "id": 73,
-      "name": "高质量家畜毛",
+      "name": "高品质家畜的毛",
       "nameTranslations": {
         "ja": "高品質な家畜の毛",
         "en": "High-Quality Animal Fibers",
         "fr": "Fourrures +",
         "es": "Pelaje de calidad",
-        "zh-TW": "高品質家畜毛",
+        "zh-TW": "高品質家畜的毛",
         "ko": "고품질의 가축의 털",
-        "zh-CN": "高质量家畜毛"
+        "zh-CN": "高品质家畜的毛"
       },
       "items": [
         {

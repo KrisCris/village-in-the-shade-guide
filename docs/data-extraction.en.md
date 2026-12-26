@@ -8,9 +8,9 @@ Only needed when the game updates or when checking data. Browsing and building t
 
 | Path | Contents |
 | --- | --- |
-| `data/generated/build-25640656/` | current snapshot (patch 1.30): base extraction plus supplemented, reviewed relationships |
-| `data/generated/build-25311578/`, `data/generated/build-24969282/` | snapshots of earlier builds, kept for comparison and no longer updated |
-| `data/schemas/build-25640656/` | verified table field offsets (earlier builds keep theirs in sibling folders) |
+| `data/generated/build-27130486/` | current snapshot with reviewed relationships |
+| `data/generated/build-25640656/`, `data/generated/build-25311578/`, `data/generated/build-24969282/` | snapshots of earlier builds, kept for comparison and no longer updated |
+| `data/schemas/build-27130486/` | verified table field offsets (earlier builds keep theirs in sibling folders) |
 | `data/sources/game-*.json` | targeted extractions: maps, game rules, fishing, the quarry, recipe lessons, exchanges, livestock, machine capacities, save editor catalogs and more |
 | other files in `data/sources/` | reference data such as asset sources and official portrait sources |
 
@@ -26,10 +26,10 @@ You need Python 3.11+, uv and your own copy of the game. Every tool only reads g
 
 ```powershell
 uv sync --extra dev
-uv run honogurashi-data verify-schemas --build-id 25640656
-uv run honogurashi-data extract --build-id 25640656 --output data/raw/review-25640656
-uv run honogurashi-data audit data/raw/review-25640656
-uv run honogurashi-data extract-icons --snapshot data/raw/review-25640656 --output output/review-icons
+uv run honogurashi-data verify-schemas --build-id 27130486
+uv run honogurashi-data extract --build-id 27130486 --output data/raw/review-27130486
+uv run honogurashi-data audit data/raw/review-27130486
+uv run honogurashi-data extract-icons --snapshot data/raw/review-27130486 --output output/review-icons
 ```
 
 `honogurashi-data` also has `diff` (compare two snapshots), `inspect-archive`, `inspect-table` and `probe` for studying table layouts.
@@ -42,11 +42,13 @@ When the game adds a language slot or changes a table, the field offsets and nes
 
 ## Targeted tools
 
+The farmland, machine capacity, cursed item and night monster extractors still check the executable from build `25640656`. Their native rules were last verified on that build. The tools stop on build `27130486` because its executable has changed.
+
 Each `tools/extract-*.py` handles one kind of data and was written for a specific build. Check each one's inputs, outputs and assumptions; together they are not a one-click update pipeline. Most write straight into their file under `data/sources/`, so start from a clean working tree and review the result with `git diff`.
 
 | Area | Tools |
 | --- | --- |
-| Maps and exploration | `extract-map-markers.py`, `extract-exploration-markers.py`, `extract-night-pickups.py`, `extract-farmland.py`, `extract-quarry.py`, `extract-fishing.py`, `extract-natural-occurrence.py` |
+| Maps and exploration | `extract-map-markers.py`, `extract-tree-map.py`, `extract-exploration-markers.py`, `extract-night-pickups.py`, `extract-farmland.py`, `extract-quarry.py`, `extract-fishing.py`, `extract-natural-occurrence.py` |
 | Rules and economy | `extract-game-rules.py`, `extract-machine-capacities.py`, `extract-livestock-products.py`, `extract-shrine-materials.py`, `extract-kappa-exchange.py`, `extract-night-exchanges.py`, `extract-construction.py`, `extract-sap-trees.py`, `extract-crop-quality.py`, `extract-calendar.py` (festivals, Evaluation Day, weekdays, nights without a late night and gift limits) |
 | Recipes and appearance | `extract-recipe-documents.py`, `extract-recipe-lessons.py`, `extract-dinner-parties.py`, `extract-cooking.py`, `extract-appearance-groups.py` |
 | Save editor | `extract-save-editor-rules.py`, `extract-save-appearance.py`, `extract-save-unlocks.py`, `extract-save-v2-catalogs.py`, `extract-save-map.py`, `extract-save-editor-icons.py` |

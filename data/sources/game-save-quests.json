@@ -95,7 +95,7 @@
             "ja": "全ての「お手伝い券」を使い切ろう",
             "en": "Use up all of the errand coupons",
             "fr": "Utilisez tous les tickets d’aide.",
-            "es": "Usa todos los vales de recado. Dile a",
+            "es": "Usa todos los vales de recado.",
             "zh-TW": "用完所有的「幫忙券」吧",
             "ko": "모든 「심부름 쿠폰」을 사용하자.",
             "zh-CN": "用完所有的“帮忙券”吧"
@@ -108,7 +108,7 @@
             "ja": "お手伝いが終わったことをリンに伝えよう",
             "en": "Let Rin know all the villagers' errands have been completed",
             "fr": "Faites un rapport à Rin.",
-            "es": "Rin que has acabado las tareas. Entrega",
+            "es": "Dile a Rin que has acabado las tareas.",
             "zh-TW": "告訴林已經幫完所有的忙了吧",
             "ko": "심부름을 완수했다고 린에게 알리자.",
             "zh-CN": "告诉林已经帮完所有的忙了吧"
@@ -116,28 +116,28 @@
           "level": 1
         },
         {
-          "name": "将委托物品交付至村长宅邸的目录吧",
+          "name": "将委托的物品交付至村长宅邸里的目录吧",
           "nameTranslations": {
             "ja": "依頼品を村長邸の目録に納品しよう",
             "en": "Deliver the items to the catalog at Kiki Manor",
             "fr": "Rassemblez les objets demandés au manoir de la cheffe.",
-            "es": "todo en la mansión de la alcaldesa.",
-            "zh-TW": "將委託物品交付至村長宅邸的目錄吧",
+            "es": "Entrega todo en la mansión de la alcaldesa.",
+            "zh-TW": "將委託的物品交付至村長宅邸裡的目錄吧",
             "ko": "의뢰한 물건을 촌장 저택의 목록에 납품하자.",
-            "zh-CN": "将委托物品交付至村长宅邸的目录吧"
+            "zh-CN": "将委托的物品交付至村长宅邸里的目录吧"
           },
           "level": 2
         },
         {
-          "name": "去向林回报已经收集完委托清单了吧",
+          "name": "去向林报告已经收集完委托物品了吧",
           "nameTranslations": {
             "ja": "依頼品を集めたことをリンに報告しよう",
             "en": "Report to Rin that the requested items are gathered",
             "fr": "Prévenez ensuite Rin.",
             "es": "Dile a Rin que ya lo tienes todo.",
-            "zh-TW": "去向林報告已經收集完委託清單了吧",
+            "zh-TW": "去向林報告已經收集完委託物品了吧",
             "ko": "의뢰받은 물건을 모두 모았다고 린에게 보고하자.",
-            "zh-CN": "去向林回报已经收集完委托清单了吧"
+            "zh-CN": "去向林报告已经收集完委托物品了吧"
           },
           "level": 3
         }
@@ -207,15 +207,15 @@
           "level": 3
         },
         {
-          "name": "在暗夜中去寻找名护的钱包吧",
+          "name": "在黑夜中去寻找名护的钱包吧",
           "nameTranslations": {
             "ja": "夜闇にナゴの財布を探しにいこう",
             "en": "Find Nago's wallet late at night",
             "fr": "Cherchez le portefeuille de Nago de nuit.",
             "es": "Busca la cartera de Nago de noche.",
-            "zh-TW": "在暗夜中去尋找名護的錢包吧",
+            "zh-TW": "在黑夜中去尋找名護的錢包吧",
             "ko": "심야에 나고의 지갑을 찾으러 가자.",
-            "zh-CN": "在暗夜中去寻找名护的钱包吧"
+            "zh-CN": "在黑夜中去寻找名护的钱包吧"
           },
           "level": 5
         },
@@ -272,28 +272,28 @@
           "level": 10
         },
         {
-          "name": "试着吹出奇迹的呼笛？吧",
+          "name": "试着吹出奇迹的呼哨？吧",
           "nameTranslations": {
             "ja": "奇跡の呼笛？を吹いてみよう",
             "en": "Try performing the Miracle Whistle?",
             "fr": "Essayez le sifflement miraculeux.",
             "es": "Prueba a usar el silbido milagroso.",
-            "zh-TW": "試著吹出奇蹟的呼笛？吧",
+            "zh-TW": "試著吹出奇蹟的呼哨？吧",
             "ko": "기적의 휘파람 신호?를 불어 보자.",
-            "zh-CN": "试着吹出奇迹的呼笛？吧"
+            "zh-CN": "试着吹出奇迹的呼哨？吧"
           },
           "level": 11
         },
         {
-          "name": "对鸡吹奏奇迹的呼笛？吧",
+          "name": "对鸡吹奏奇迹的呼哨？吧",
           "nameTranslations": {
             "ja": "ニワトリに奇跡の呼笛？を披露しよう",
             "en": "Perform the Miracle Whistle for the chicken",
             "fr": "Sifflez devant la poule.",
             "es": "Tócale el ¿silbato? a la gallina.",
-            "zh-TW": "對雞吹奏奇蹟的呼笛？吧",
+            "zh-TW": "對雞吹奏奇蹟的呼哨？吧",
             "ko": "닭에게 기적의 휘파람 신호?를 불어 주자.",
-            "zh-CN": "对鸡吹奏奇迹的呼笛？吧"
+            "zh-CN": "对鸡吹奏奇迹的呼哨？吧"
           },
           "level": 13
         },
@@ -519,7 +519,7 @@
           "level": 0
         },
         {
-          "name": "在深夜在隘口最深处和堇怜碰面吧",
+          "name": "在深夜于隘口最深处和堇怜碰面吧",
           "nameTranslations": {
             "ja": "深夜に峠の最奥でスミレに会おう",
             "en": "Meet Sumire deep in the pass late at night",
@@ -527,7 +527,7 @@
             "es": "Encuentra a Sumire al final del paso de madrugada.",
             "zh-TW": "在深夜於隘口最深處和堇怜碰面吧",
             "ko": "심야에 고개의 가장 깊은 곳에서 스미레를 만나자.",
-            "zh-CN": "在深夜在隘口最深处和堇怜碰面吧"
+            "zh-CN": "在深夜于隘口最深处和堇怜碰面吧"
           },
           "level": 1
         },
@@ -589,7 +589,7 @@
             "ja": "山奥の大橋にヨウが居ないか見にいこう",
             "en": "Search for Yoh at the bridge deep in the mountains",
             "fr": "Cherchez Yoh au grand pont de la montagne.",
-            "es": "Ve al puente de la montaña a buscar a Yoh",
+            "es": "Ve al puente de la montaña a buscar a Yoh.",
             "zh-TW": "去深山的大橋看看洋在不在吧",
             "ko": "산속의 대교에 요우가 없는지 확인하러 가자.",
             "zh-CN": "去深山的大桥看看洋在不在吧"
@@ -602,7 +602,7 @@
             "ja": "もう一度、山奥の大橋の先へいこう",
             "en": "Cross the bridge deep in the mountains once more",
             "fr": "Retournez au-delà du pont.",
-            "es": "Cruza el puente de nuevo",
+            "es": "Cruza el puente de nuevo.",
             "zh-TW": "再次前往深山大橋的另一頭吧",
             "ko": "다시 한번 산속의 대교 앞으로 가자.",
             "zh-CN": "再次前往深山大桥的另一头吧"
@@ -615,7 +615,7 @@
             "ja": "廃屋で声の主を探そう",
             "en": "Search the abandoned house for the source of the voice",
             "fr": "Trouvez la voix dans la maison abandonnée.",
-            "es": "Busca la voz en la casa abandonada",
+            "es": "Busca la voz en la casa abandonada.",
             "zh-TW": "在廢棄屋裡尋找聲音來源吧",
             "ko": "폐가에서 목소리의 주인을 찾아보자.",
             "zh-CN": "在废弃屋里寻找声音来源吧"
@@ -628,7 +628,7 @@
             "ja": "食堂へロッカクの話を聞きにいこう",
             "en": "Go to the diner to hear Rokkaku's story",
             "fr": "Allez au restaurant parler à Rokkaku.",
-            "es": "Habla con Rokkaku en el restaurante",
+            "es": "Habla con Rokkaku en el restaurante.",
             "zh-TW": "去餐廳找六角談談吧",
             "ko": "식당으로 가서 롯카쿠의 이야기를 듣자",
             "zh-CN": "去餐厅找六角谈谈吧"
@@ -641,7 +641,7 @@
             "ja": "大橋の向こうへ、声の主を探しにいこう",
             "en": "Cross the large bridge to search for the source of the voice",
             "fr": "Traversez le pont à la recherche de la voix.",
-            "es": "Ve al puente y busca al dueño de la voz",
+            "es": "Ve al puente y busca al dueño de la voz.",
             "zh-TW": "去大橋的另一頭尋找聲音來源吧",
             "ko": "큰 다리 너머, 목소리의 주인을 찾으러 가자.",
             "zh-CN": "去大桥的另一头寻找声音来源吧"
@@ -680,7 +680,7 @@
             "ja": "オノを金の延べ棒で改良しよう",
             "en": "Upgrade the axe with gold ingots",
             "fr": "Améliorez la hache avec un lingot d’or.",
-            "es": "Mejora el hacha con lingotes de oro",
+            "es": "Mejora el hacha con lingotes de oro.",
             "zh-TW": "用金條改良斧頭吧",
             "ko": "도끼를 금 주괴로 개량하자.",
             "zh-CN": "用金条改良斧头吧"
@@ -693,7 +693,7 @@
             "ja": "午後５時までに憑き藪へいこう",
             "en": "Go to the Haunted Thicket by 5:00 PM",
             "fr": "Allez au fourré maudit avant 17 h.",
-            "es": "Ve a la Espesura Maldita antes de las 17:00",
+            "es": "Ve a la Espesura Maldita antes de las 17:00.",
             "zh-TW": "在下午5點之前前往附身草叢吧",
             "ko": "오후 5시까지 미혹의 대숲에 가자.",
             "zh-CN": "在下午5点之前前往附身草丛吧"
@@ -873,16 +873,16 @@
     {
       "id": 11,
       "code": "QUEST_ID_HUNTER_01",
-      "name": "帮忙驹子",
+      "name": "驹子的委托",
       "description": "交出帮忙券，接下了驹子的委托。",
       "nameTranslations": {
         "ja": "コマコのお手伝い",
         "en": "Komako's Errand",
         "fr": "Coup de main à Komako",
         "es": "Ayuda a Komako",
-        "zh-TW": "幫忙駒子",
+        "zh-TW": "駒子的委託",
         "ko": "코마코의 심부름",
-        "zh-CN": "帮忙驹子"
+        "zh-CN": "驹子的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、コマコから依頼を受けた。",
@@ -938,16 +938,16 @@
     {
       "id": 12,
       "code": "QUEST_ID_ORPHAN_01",
-      "name": "帮忙帷",
+      "name": "帷的委托",
       "description": "交出帮忙券，接下了帷的委托。",
       "nameTranslations": {
         "ja": "トバリのお手伝い",
         "en": "Tobari's Errand",
         "fr": "Coup de main à Tobari",
         "es": "Ayuda a Tobari",
-        "zh-TW": "幫忙帷",
+        "zh-TW": "帷的委託",
         "ko": "토바리의 심부름",
-        "zh-CN": "帮忙帷"
+        "zh-CN": "帷的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、トバリから依頼を受けた。",
@@ -1003,16 +1003,16 @@
     {
       "id": 13,
       "code": "QUEST_ID_BOY_01",
-      "name": "帮忙堇怜",
+      "name": "堇怜的委托",
       "description": "交出帮忙券，接下了堇怜的委托。",
       "nameTranslations": {
         "ja": "スミレのお手伝い",
         "en": "Sumire's Errand",
         "fr": "Coup de main à Sumire",
         "es": "Ayuda a Sumire",
-        "zh-TW": "幫忙堇怜",
+        "zh-TW": "堇怜的委託",
         "ko": "스미레의 심부름",
-        "zh-CN": "帮忙堇怜"
+        "zh-CN": "堇怜的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、スミレから依頼を受けた。",
@@ -1068,16 +1068,16 @@
     {
       "id": 14,
       "code": "QUEST_ID_STREET_VENDOR_01",
-      "name": "帮忙琪娜娜",
+      "name": "琪娜娜的委托",
       "description": "交出帮忙券，接下了琪娜娜的委托。",
       "nameTranslations": {
         "ja": "チナナのお手伝い",
         "en": "Chinana's Errand",
         "fr": "Coup de main à Chinana",
         "es": "Ayuda a Chinana",
-        "zh-TW": "幫忙琪娜娜",
+        "zh-TW": "琪娜娜的委託",
         "ko": "치나나의 심부름",
-        "zh-CN": "帮忙琪娜娜"
+        "zh-CN": "琪娜娜的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、チナナから依頼を受けた。",
@@ -1133,16 +1133,16 @@
     {
       "id": 15,
       "code": "QUEST_ID_GIRL_01",
-      "name": "帮忙洋",
+      "name": "洋的委托",
       "description": "交出帮忙券，接下了洋的委托。",
       "nameTranslations": {
         "ja": "ヨウのお手伝い",
         "en": "Yoh's Errand",
         "fr": "Coup de main à Yoh",
         "es": "Ayuda a Yoh",
-        "zh-TW": "幫忙洋",
+        "zh-TW": "洋的委託",
         "ko": "요우의 심부름",
-        "zh-CN": "帮忙洋"
+        "zh-CN": "洋的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、ヨウから依頼を受けた。",
@@ -1198,16 +1198,16 @@
     {
       "id": 16,
       "code": "QUEST_ID_GENERAL_STORE_MASTER_01",
-      "name": "帮忙茶梅",
+      "name": "茶梅的委托",
       "description": "交出帮忙券，接下了茶梅的委托。",
       "nameTranslations": {
         "ja": "サザンカのお手伝い",
         "en": "Sazanka's Errand",
         "fr": "Coup de main à Sazanka",
         "es": "Ayuda a Sazanka",
-        "zh-TW": "幫忙茶梅",
+        "zh-TW": "茶梅的委託",
         "ko": "사잔카의 심부름",
-        "zh-CN": "帮忙茶梅"
+        "zh-CN": "茶梅的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、サザンカから依頼を受けた。",
@@ -1263,16 +1263,16 @@
     {
       "id": 17,
       "code": "QUEST_ID_YOUNG_MAN_01",
-      "name": "帮忙裕太",
+      "name": "裕太的委托",
       "description": "交出帮忙券，接下了裕太的委托。",
       "nameTranslations": {
         "ja": "ユータのお手伝い",
         "en": "Yuta's Errand",
         "fr": "Coup de main à Yuta",
         "es": "Ayuda a Yuta",
-        "zh-TW": "幫忙裕太",
+        "zh-TW": "裕太的委託",
         "ko": "유타의 심부름",
-        "zh-CN": "帮忙裕太"
+        "zh-CN": "裕太的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、ユータから依頼を受けた。",
@@ -1328,16 +1328,16 @@
     {
       "id": 18,
       "code": "QUEST_ID_OLD_MAN_01",
-      "name": "帮忙六角",
+      "name": "六角的委托",
       "description": "交出帮忙券，接下了六角的委托。",
       "nameTranslations": {
         "ja": "ロッカクのお手伝い",
         "en": "Rokkaku's Errand",
         "fr": "Coup de main à Rokkaku",
         "es": "Ayuda a Rokkaku",
-        "zh-TW": "幫忙六角",
+        "zh-TW": "六角的委託",
         "ko": "롯카쿠의 심부름",
-        "zh-CN": "帮忙六角"
+        "zh-CN": "六角的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、ロッカクから依頼を受けた。",
@@ -1363,7 +1363,7 @@
           "level": 0
         },
         {
-          "name": "向六角回报便当已经送达了吧",
+          "name": "向六角汇报便当已经送达了吧",
           "nameTranslations": {
             "ja": "届けたことをロッカクに報告しよう",
             "en": "Report back to Rokkaku",
@@ -1371,7 +1371,7 @@
             "es": "Dile a Rokkaku que entregaste el bento.",
             "zh-TW": "向六角報告便當已經送達了吧",
             "ko": "전해 줬다고 롯카쿠에게 보고하자.",
-            "zh-CN": "向六角回报便当已经送达了吧"
+            "zh-CN": "向六角汇报便当已经送达了吧"
           },
           "level": 1
         }
@@ -1380,16 +1380,16 @@
     {
       "id": 19,
       "code": "QUEST_ID_SECRETARY_01",
-      "name": "帮忙今野",
+      "name": "今野的委托",
       "description": "交出帮忙券，接下了今野的委托。",
       "nameTranslations": {
         "ja": "コンノのお手伝い",
         "en": "Konno's Errand",
         "fr": "Coup de main à Kinno",
         "es": "Ayuda a Konno",
-        "zh-TW": "幫忙今野",
+        "zh-TW": "今野的委託",
         "ko": "콘노의 심부름",
-        "zh-CN": "帮忙今野"
+        "zh-CN": "今野的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、コンノから依頼を受けた。",
@@ -1445,16 +1445,16 @@
     {
       "id": 20,
       "code": "QUEST_ID_FEMALE_DOCTOR_01",
-      "name": "帮忙莲实",
+      "name": "莲实的委托",
       "description": "交出帮忙券，接下了莲实的委托。",
       "nameTranslations": {
         "ja": "ハスミのお手伝い",
         "en": "Hasumi's Errand",
         "fr": "Coup de main à Hasumi",
         "es": "Ayuda a Hasumi",
-        "zh-TW": "幫忙蓮實",
+        "zh-TW": "蓮實的委託",
         "ko": "하스미의 심부름",
-        "zh-CN": "帮忙莲实"
+        "zh-CN": "莲实的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、ハスミから依頼を受けた。",
@@ -1510,16 +1510,16 @@
     {
       "id": 21,
       "code": "QUEST_ID_CARPENTER_01",
-      "name": "帮忙木助",
+      "name": "木助的委托",
       "description": "交出帮忙券，接下了木助的委托。",
       "nameTranslations": {
         "ja": "キスケのお手伝い",
         "en": "Kisuke's Errand",
         "fr": "Coup de main à Kisuke",
         "es": "Ayuda a Kisuke",
-        "zh-TW": "幫忙木助",
+        "zh-TW": "木助的委託",
         "ko": "키스케의 심부름",
-        "zh-CN": "帮忙木助"
+        "zh-CN": "木助的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、キスケから依頼を受けた。",
@@ -1545,7 +1545,7 @@
           "level": 0
         },
         {
-          "name": "向木助回报已经破坏落石了吧",
+          "name": "向木助汇报已经破坏落石了吧",
           "nameTranslations": {
             "ja": "落石を壊したことをキスケに報告しよう",
             "en": "Tell Kisuke the boulder has been destroyed",
@@ -1553,7 +1553,7 @@
             "es": "Dile a Kisuke que has acabado.",
             "zh-TW": "向木助報告已經破壞落石了吧",
             "ko": "낙석을 부쉈다고 키스케에게 보고하자.",
-            "zh-CN": "向木助回报已经破坏落石了吧"
+            "zh-CN": "向木助汇报已经破坏落石了吧"
           },
           "level": 1
         },
@@ -1575,16 +1575,16 @@
     {
       "id": 22,
       "code": "QUEST_ID_WOODCUTTER_01",
-      "name": "帮忙四郎治",
+      "name": "四郎治的委托",
       "description": "交出帮忙券，接下了四郎治的委托。",
       "nameTranslations": {
         "ja": "シロージのお手伝い",
         "en": "Shiroji's Errand",
         "fr": "Coup de main à Shiroji",
         "es": "Ayuda a Shiroji",
-        "zh-TW": "幫忙四郎治",
+        "zh-TW": "四郎治的委託",
         "ko": "시로지의 심부름",
-        "zh-CN": "帮忙四郎治"
+        "zh-CN": "四郎治的委托"
       },
       "descriptionTranslations": {
         "ja": "お手伝い券を渡し、シロージから依頼を受けた。",
@@ -1610,7 +1610,7 @@
           "level": 0
         },
         {
-          "name": "去向四郎治回报吧",
+          "name": "去向四郎治汇报吧",
           "nameTranslations": {
             "ja": "シロージに報告しにいこう",
             "en": "Report to Shiroji",
@@ -1618,7 +1618,7 @@
             "es": "Informa a Shiroji.",
             "zh-TW": "去向四郎治報告吧",
             "ko": "시로지에게 보고하러 가자.",
-            "zh-CN": "去向四郎治回报吧"
+            "zh-CN": "去向四郎治汇报吧"
           },
           "level": 1
         },
@@ -1636,15 +1636,15 @@
           "level": 2
         },
         {
-          "name": "前往深山吧",
+          "name": "前往山中深处吧",
           "nameTranslations": {
             "ja": "山の奥へいこう",
             "en": "Head back into the mountains",
             "fr": "Allez au fond de la montagne.",
-            "es": "",
-            "zh-TW": "前往深山吧",
+            "es": "Ve a lo más profundo de la montaña.",
+            "zh-TW": "前往山中深處吧",
             "ko": "산속으로 가자.",
-            "zh-CN": "前往深山吧"
+            "zh-CN": "前往山中深处吧"
           },
           "level": 4
         }
@@ -1707,7 +1707,7 @@
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP>ジャンプ",
-        "en": "<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP> Jump",
+        "en": "<cmd CMD_UNIT_MOVE_STICK>+<cmd CMD_UNIT_JUMP> Jump",
         "fr": "<cmd CMD_UNIT_MOVE_STICK>+<cmd CMD_UNIT_JUMP>Saut",
         "es": "<cmd CMD_UNIT_MOVE_STICK>+<cmd CMD_UNIT_JUMP>Saltar",
         "zh-TW": "<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP>跳躍",
@@ -1732,7 +1732,7 @@
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MOVE_ANGLE>＋<cmd CMD_UNIT_MOVE_STICK>その場で回転",
-        "en": "<cmd CMD_UNIT_MOVE_ANGLE>＋<cmd CMD_UNIT_MOVE_STICK> Rotate in place",
+        "en": "<cmd CMD_UNIT_MOVE_ANGLE>+<cmd CMD_UNIT_MOVE_STICK> Rotate in place",
         "fr": "<cmd CMD_UNIT_MOVE_ANGLE>+<cmd CMD_UNIT_MOVE_STICK>Tourner sur place",
         "es": "<cmd CMD_UNIT_MOVE_ANGLE>+<cmd CMD_UNIT_MOVE_STICK>Girar en el sitio",
         "zh-TW": "<cmd CMD_UNIT_MOVE_ANGLE>＋<cmd CMD_UNIT_MOVE_STICK>原地旋轉",
@@ -1757,7 +1757,7 @@
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MOVE_PARALLEL>＋<cmd CMD_UNIT_MOVE_STICK>平行移動",
-        "en": "<cmd CMD_UNIT_MOVE_PARALLEL>＋<cmd CMD_UNIT_MOVE_STICK> Sidestep",
+        "en": "<cmd CMD_UNIT_MOVE_PARALLEL>+<cmd CMD_UNIT_MOVE_STICK> Sidestep",
         "fr": "<cmd CMD_UNIT_MOVE_PARALLEL>+<cmd CMD_UNIT_MOVE_STICK>Pas de côté",
         "es": "<cmd CMD_UNIT_MOVE_PARALLEL>+<cmd CMD_UNIT_MOVE_STICK>Desplazamiento lateral",
         "zh-TW": "<cmd CMD_UNIT_MOVE_PARALLEL>＋<cmd CMD_UNIT_MOVE_STICK>平行移動",
@@ -1782,7 +1782,7 @@
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP>ジャンプ２",
-        "en": "<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP> Jump 2",
+        "en": "<cmd CMD_UNIT_MOVE_STICK>+<cmd CMD_UNIT_JUMP> Jump 2",
         "fr": "<cmd CMD_UNIT_MOVE_STICK>+<cmd CMD_UNIT_JUMP>Saut 2",
         "es": "<cmd CMD_UNIT_MOVE_STICK>+<cmd CMD_UNIT_JUMP>Salto 2",
         "zh-TW": "<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP>跳躍2",
@@ -1807,7 +1807,7 @@
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP>ジャンプ３",
-        "en": "<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP> Jump 3",
+        "en": "<cmd CMD_UNIT_MOVE_STICK>+<cmd CMD_UNIT_JUMP> Jump 3",
         "fr": "<cmd CMD_UNIT_MOVE_STICK>+<cmd CMD_UNIT_JUMP>Saut 3",
         "es": "<cmd CMD_UNIT_MOVE_STICK>+<cmd CMD_UNIT_JUMP>Salto 3",
         "zh-TW": "<cmd CMD_UNIT_MOVE_STICK>＋<cmd CMD_UNIT_JUMP>跳躍3",
@@ -1828,16 +1828,16 @@
     {
       "id": 32,
       "code": "QUEST_ID_TUTORIAL_10",
-      "name": "<cmd CMD_UNIT_MAIN_MENU -offsetY -5>查看地图",
+      "name": "<cmd CMD_UNIT_MAIN_MENU>查看地图",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MAIN_MENU>地図を見る",
         "en": "<cmd CMD_UNIT_MAIN_MENU> View the map",
         "fr": "<cmd CMD_UNIT_MAIN_MENU>Consultez la carte",
         "es": "<cmd CMD_UNIT_MAIN_MENU>Mira el mapa",
-        "zh-TW": "<cmd CMD_UNIT_MAIN_MENU -offsetY -5>查看地圖",
+        "zh-TW": "<cmd CMD_UNIT_MAIN_MENU>查看地圖",
         "ko": "<cmd CMD_UNIT_MAIN_MENU -offsetY -5>지도 보기",
-        "zh-CN": "<cmd CMD_UNIT_MAIN_MENU -offsetY -5>查看地图"
+        "zh-CN": "<cmd CMD_UNIT_MAIN_MENU>查看地图"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -1853,16 +1853,16 @@
     {
       "id": 33,
       "code": "QUEST_ID_CHAPTER_01_01",
-      "name": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>移动至树木处",
+      "name": "<cmd CMD_UNIT_MOVE_STICK>移动至树木处",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MOVE_STICK>木まで移動する",
         "en": "<cmd CMD_UNIT_MOVE_STICK> Move to the tree",
         "fr": "<cmd CMD_UNIT_MOVE_STICK>Allez à l’arbre",
         "es": "<cmd CMD_UNIT_MOVE_STICK>Ve hasta el árbol",
-        "zh-TW": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>移動至樹木處",
+        "zh-TW": "<cmd CMD_UNIT_MOVE_STICK>移動至樹木處",
         "ko": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>나무까지 이동하기",
-        "zh-CN": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>移动至树木处"
+        "zh-CN": "<cmd CMD_UNIT_MOVE_STICK>移动至树木处"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -1878,16 +1878,16 @@
     {
       "id": 34,
       "code": "QUEST_ID_CHAPTER_01_02",
-      "name": "<cmd CMD_UNIT_ACTION -offsetY -5>使用斧头砍倒树木",
+      "name": "<cmd CMD_UNIT_ACTION>使用斧头砍倒树木",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_ACTION>オノで木を切り倒せ",
         "en": "<cmd CMD_UNIT_ACTION> Use the axe to cut down the tree",
         "fr": "<cmd CMD_UNIT_ACTION>Utilisez la hache pour abattre l’arbre",
         "es": "<cmd CMD_UNIT_ACTION>Usa el hacha para talar",
-        "zh-TW": "<cmd CMD_UNIT_ACTION -offsetY -5>使用斧頭砍倒樹木",
+        "zh-TW": "<cmd CMD_UNIT_ACTION>使用斧頭砍倒樹木",
         "ko": "<cmd CMD_UNIT_ACTION -offsetY -5> 도끼로 나무를 베어 쓰러뜨려라",
-        "zh-CN": "<cmd CMD_UNIT_ACTION -offsetY -5>使用斧头砍倒树木"
+        "zh-CN": "<cmd CMD_UNIT_ACTION>使用斧头砍倒树木"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -1903,16 +1903,16 @@
     {
       "id": 35,
       "code": "QUEST_ID_CHAPTER_01_03",
-      "name": "<cmd CMD_UNIT_ACTION -offsetY -5>使用十字镐敲碎所有石头",
+      "name": "<cmd CMD_UNIT_ACTION>使用十字镐敲碎所有石头",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_ACTION>ツルハシで全ての石を壊せ",
         "en": "<cmd CMD_UNIT_ACTION> Break all the rocks with the pickaxe",
         "fr": "<cmd CMD_UNIT_ACTION>Cassez toutes les pierres à l’aide de la pioche",
         "es": "<cmd CMD_UNIT_ACTION>Rompe todas las piedras con el pico",
-        "zh-TW": "<cmd CMD_UNIT_ACTION -offsetY -5>使用十字鎬敲碎所有石頭",
+        "zh-TW": "<cmd CMD_UNIT_ACTION>使用十字鎬敲碎所有石頭",
         "ko": "<cmd CMD_UNIT_ACTION -offsetY -5> 곡괭이로 모든 돌을 부숴라",
-        "zh-CN": "<cmd CMD_UNIT_ACTION -offsetY -5>使用十字镐敲碎所有石头"
+        "zh-CN": "<cmd CMD_UNIT_ACTION>使用十字镐敲碎所有石头"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -1928,16 +1928,16 @@
     {
       "id": 36,
       "code": "QUEST_ID_CHAPTER_01_04",
-      "name": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>移动至田地",
+      "name": "<cmd CMD_UNIT_MOVE_STICK>移动至田地",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MOVE_STICK>畑まで移動する",
         "en": "<cmd CMD_UNIT_MOVE_STICK> Move to the field",
         "fr": "<cmd CMD_UNIT_MOVE_STICK>Allez au champ",
         "es": "<cmd CMD_UNIT_MOVE_STICK>Ve hasta la parcela",
-        "zh-TW": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>移動至田地",
+        "zh-TW": "<cmd CMD_UNIT_MOVE_STICK>移動至田地",
         "ko": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>밭까지 이동하기",
-        "zh-CN": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>移动至田地"
+        "zh-CN": "<cmd CMD_UNIT_MOVE_STICK>移动至田地"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -1953,16 +1953,16 @@
     {
       "id": 37,
       "code": "QUEST_ID_CHAPTER_01_05",
-      "name": "<cmd CMD_UNIT_ACTION -offsetY -5>使用锄头锄地",
+      "name": "<cmd CMD_UNIT_ACTION>使用锄头锄地",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_ACTION>クワで土を耕せ",
         "en": "<cmd CMD_UNIT_ACTION> Use the hoe to till the soil",
         "fr": "<cmd CMD_UNIT_ACTION>Utilisez la houe pour labourer le sol",
         "es": "<cmd CMD_UNIT_ACTION>Ara con la azada",
-        "zh-TW": "<cmd CMD_UNIT_ACTION -offsetY -5>使用鋤頭鋤地",
+        "zh-TW": "<cmd CMD_UNIT_ACTION>使用鋤頭鋤地",
         "ko": "<cmd CMD_UNIT_ACTION -offsetY -5> 괭이로 흙을 일궈라",
-        "zh-CN": "<cmd CMD_UNIT_ACTION -offsetY -5>使用锄头锄地"
+        "zh-CN": "<cmd CMD_UNIT_ACTION>使用锄头锄地"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -1978,16 +1978,16 @@
     {
       "id": 38,
       "code": "QUEST_ID_CHAPTER_01_06",
-      "name": "<cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5>＋<cmd CMD_UNIT_MOVE_STICK -offsetY -5>以平行移动选择要翻整的位置",
+      "name": "<cmd CMD_UNIT_MOVE_PARALLEL>＋<cmd CMD_UNIT_MOVE_STICK>以平行移动选择要翻整的位置",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MOVE_PARALLEL>＋<cmd CMD_UNIT_MOVE_STICK>並行移動で耕す場所を選ぶ",
         "en": "Hold <cmd CMD_UNIT_MOVE_PARALLEL> to strafe and <cmd CMD_UNIT_MOVE_STICK> to choose where to till",
         "fr": "<cmd CMD_UNIT_MOVE_PARALLEL>+<cmd CMD_UNIT_MOVE_STICK>Déplacez-vous latéralement et labourez le sol",
         "es": "<cmd CMD_UNIT_MOVE_PARALLEL>+<cmd CMD_UNIT_MOVE_STICK>Muévete lateralmente para seleccionar dónde arar",
-        "zh-TW": "<cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5>＋<cmd CMD_UNIT_MOVE_STICK -offsetY -5>以平行移動選擇要翻整的位置",
+        "zh-TW": "<cmd CMD_UNIT_MOVE_PARALLEL>＋<cmd CMD_UNIT_MOVE_STICK>以平行移動選擇要翻整的位置",
         "ko": "<cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5>+<cmd CMD_UNIT_MOVE_STICK -offsetY -5>평행 이동으로 어느 땅을 일굴지 고르기",
-        "zh-CN": "<cmd CMD_UNIT_MOVE_PARALLEL -offsetY -5>＋<cmd CMD_UNIT_MOVE_STICK -offsetY -5>以平行移动选择要翻整的位置"
+        "zh-CN": "<cmd CMD_UNIT_MOVE_PARALLEL>＋<cmd CMD_UNIT_MOVE_STICK>以平行移动选择要翻整的位置"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -2003,16 +2003,16 @@
     {
       "id": 39,
       "code": "QUEST_ID_CHAPTER_01_07",
-      "name": "<cmd CMD_INTERACTION_TRIANGLE -offsetY -5>播种",
+      "name": "<cmd CMD_INTERACTION_TRIANGLE>播种",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_INTERACTION_TRIANGLE>種を撒け",
         "en": "<cmd CMD_INTERACTION_TRIANGLE> Sow seeds",
         "fr": "<cmd CMD_INTERACTION_TRIANGLE>Semez les graines",
         "es": "<cmd CMD_INTERACTION_TRIANGLE>Planta semillas",
-        "zh-TW": "<cmd CMD_INTERACTION_TRIANGLE -offsetY -5>播種",
+        "zh-TW": "<cmd CMD_INTERACTION_TRIANGLE>播種",
         "ko": "<cmd CMD_INTERACTION_TRIANGLE -offsetY -5> 씨를 뿌려라",
-        "zh-CN": "<cmd CMD_INTERACTION_TRIANGLE -offsetY -5>播种"
+        "zh-CN": "<cmd CMD_INTERACTION_TRIANGLE>播种"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -2028,16 +2028,16 @@
     {
       "id": 40,
       "code": "QUEST_ID_CHAPTER_01_08",
-      "name": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>移动至水边",
+      "name": "<cmd CMD_UNIT_MOVE_STICK>移动至水边",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MOVE_STICK>水辺まで移動する",
         "en": "<cmd CMD_UNIT_MOVE_STICK> Move to the water",
         "fr": "<cmd CMD_UNIT_MOVE_STICK>Approchez-vous de l’eau",
         "es": "<cmd CMD_UNIT_MOVE_STICK>Ve hasta el agua",
-        "zh-TW": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>移動至水邊",
+        "zh-TW": "<cmd CMD_UNIT_MOVE_STICK>移動至水邊",
         "ko": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>물가까지 이동하기",
-        "zh-CN": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>移动至水边"
+        "zh-CN": "<cmd CMD_UNIT_MOVE_STICK>移动至水边"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -2053,16 +2053,16 @@
     {
       "id": 41,
       "code": "QUEST_ID_CHAPTER_01_09",
-      "name": "<cmd CMD_UNIT_ACTION -offsetY -5>用浇水壶汲水",
+      "name": "<cmd CMD_UNIT_ACTION>用浇水壶汲水",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_ACTION>ジョウロに水をくむ",
         "en": "<cmd CMD_UNIT_ACTION> Fill the watering can with water",
         "fr": "<cmd CMD_UNIT_ACTION>Remplissez l’arrosoir",
         "es": "<cmd CMD_UNIT_ACTION>Llena la regadera",
-        "zh-TW": "<cmd CMD_UNIT_ACTION -offsetY -5>用澆水壺汲水",
+        "zh-TW": "<cmd CMD_UNIT_ACTION>用澆水壺汲水",
         "ko": "<cmd CMD_UNIT_ACTION -offsetY -5>물뿌리개로 물을 뜨기",
-        "zh-CN": "<cmd CMD_UNIT_ACTION -offsetY -5>用浇水壶汲水"
+        "zh-CN": "<cmd CMD_UNIT_ACTION>用浇水壶汲水"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -2078,16 +2078,16 @@
     {
       "id": 42,
       "code": "QUEST_ID_CHAPTER_01_10",
-      "name": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>回到田地",
+      "name": "<cmd CMD_UNIT_MOVE_STICK>回到田地",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_MOVE_STICK>畑まで戻る",
         "en": "<cmd CMD_UNIT_MOVE_STICK> Return to the field",
         "fr": "<cmd CMD_UNIT_MOVE_STICK>Retournez au champ",
         "es": "<cmd CMD_UNIT_MOVE_STICK>Vuelve a la parcela",
-        "zh-TW": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>回到田地",
+        "zh-TW": "<cmd CMD_UNIT_MOVE_STICK>回到田地",
         "ko": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>밭으로 돌아가기",
-        "zh-CN": "<cmd CMD_UNIT_MOVE_STICK -offsetY -5>回到田地"
+        "zh-CN": "<cmd CMD_UNIT_MOVE_STICK>回到田地"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -2103,16 +2103,16 @@
     {
       "id": 43,
       "code": "QUEST_ID_CHAPTER_01_11",
-      "name": "<cmd CMD_UNIT_ACTION -offsetY -5>用浇水壶对种子浇水",
+      "name": "<cmd CMD_UNIT_ACTION>用浇水壶对种子浇水",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_UNIT_ACTION>ジョウロで種に水を撒け",
         "en": "<cmd CMD_UNIT_ACTION> Use the watering can to water the seeds",
         "fr": "<cmd CMD_UNIT_ACTION>Arrosez les graines avec l’arrosoir",
         "es": "<cmd CMD_UNIT_ACTION>Riega las semillas",
-        "zh-TW": "<cmd CMD_UNIT_ACTION -offsetY -5>用澆水壺對種子澆水",
+        "zh-TW": "<cmd CMD_UNIT_ACTION>用澆水壺對種子澆水",
         "ko": "<cmd CMD_UNIT_ACTION -offsetY -5> 물뿌리개로 씨에 물을 뿌려라",
-        "zh-CN": "<cmd CMD_UNIT_ACTION -offsetY -5>用浇水壶对种子浇水"
+        "zh-CN": "<cmd CMD_UNIT_ACTION>用浇水壶对种子浇水"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -2638,7 +2638,7 @@
           "level": 0
         },
         {
-          "name": "向林回报吧",
+          "name": "向林汇报吧",
           "nameTranslations": {
             "ja": "リンに報告しよう",
             "en": "Report to Rin",
@@ -2646,7 +2646,7 @@
             "es": "Informa a Rin.",
             "zh-TW": "向林報告吧",
             "ko": "린에게 보고하자.",
-            "zh-CN": "向林回报吧"
+            "zh-CN": "向林汇报吧"
           },
           "level": 1
         }
@@ -2681,7 +2681,7 @@
       "id": 86,
       "code": "QUEST_ID_CHAPTER_04_10",
       "name": "再继续修缮祠堂吧",
-      "description": "把位在岔路的祠堂修得更气派吧。",
+      "description": "把位于岔路的祠堂修得更气派吧。",
       "nameTranslations": {
         "ja": "もっともっと祠を直そう",
         "en": "Make further repairs to the shrine",
@@ -2698,7 +2698,7 @@
         "es": "Haz el santuario del cruce aún más imponente",
         "zh-TW": "把位於岔路的祠堂修得更氣派吧。",
         "ko": "갈림길에 있는 사당을 좀 더 근사하게 만들어 주자.",
-        "zh-CN": "把位在岔路的祠堂修得更气派吧。"
+        "zh-CN": "把位于岔路的祠堂修得更气派吧。"
       },
       "steps": []
     },
@@ -2734,11 +2734,11 @@
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "<cmd CMD_INTERACTION_LONG_CANCEL>＋<cmd CMD_UNIT_MOVE_STICK> 鵺の皮で早駆け",
-        "en": "<cmd CMD_INTERACTION_LONG_CANCEL>＋<cmd CMD_UNIT_MOVE_STICK> Dash with the nue pelt",
-        "fr": "<cmd CMD_INTERACTION_LONG_CANCEL>＋<cmd CMD_UNIT_MOVE_STICK>Courez avec la peau de Nue",
-        "es": "<cmd CMD_INTERACTION_LONG_CANCEL>＋<cmd CMD_UNIT_MOVE_STICK>Corre con el pelaje de Nue",
+        "en": "<cmd CMD_INTERACTION_LONG_CANCEL>+<cmd CMD_UNIT_MOVE_STICK> Dash with the nue pelt",
+        "fr": "<cmd CMD_INTERACTION_LONG_CANCEL>+<cmd CMD_UNIT_MOVE_STICK>Courez avec la peau de Nue",
+        "es": "<cmd CMD_INTERACTION_LONG_CANCEL>+<cmd CMD_UNIT_MOVE_STICK>Corre con el pelaje de Nue",
         "zh-TW": "<cmd CMD_INTERACTION_LONG_CANCEL>＋<cmd CMD_UNIT_MOVE_STICK> 用鵺皮快速移動",
-        "ko": "<cmd CMD_INTERACTION_LONG_CANCEL>＋<cmd CMD_UNIT_MOVE_STICK> 누에 가죽으로 빠르게 달려라",
+        "ko": "<cmd CMD_INTERACTION_LONG_CANCEL>+<cmd CMD_UNIT_MOVE_STICK> 누에 가죽으로 빠르게 달려라",
         "zh-CN": "<cmd CMD_INTERACTION_LONG_CANCEL>＋<cmd CMD_UNIT_MOVE_STICK> 用鵺皮快速移动"
       },
       "descriptionTranslations": {
@@ -2780,16 +2780,16 @@
     {
       "id": 90,
       "code": "QUEST_ID_CHAPTER_05_00_03",
-      "name": "尝试使用奇迹的呼笛",
+      "name": "尝试使用奇迹的呼哨",
       "description": "！这个任务没有这个字符串！",
       "nameTranslations": {
         "ja": "奇跡の呼笛を試せ",
         "en": "Test the Miracle Whistle",
         "fr": "Utilisez le sifflement miraculeux",
         "es": "Prueba el silbido milagroso",
-        "zh-TW": "嘗試使用奇蹟的呼笛",
+        "zh-TW": "嘗試使用奇蹟的呼哨",
         "ko": "기적의 휘파람 신호를 시험해 봐라",
-        "zh-CN": "尝试使用奇迹的呼笛"
+        "zh-CN": "尝试使用奇迹的呼哨"
       },
       "descriptionTranslations": {
         "ja": "！このクエストではこのテキストはありません！",
@@ -3091,7 +3091,7 @@
         "fr": "16 h : Jour de fête",
         "es": "16 h Festival",
         "zh-TW": "PM 4:00　廟會日",
-        "ko": "오후 4시 축제/축제 날",
+        "ko": "오후 4시 축제",
         "zh-CN": "PM 4:00　庙会日"
       },
       "descriptionTranslations": {
@@ -3159,7 +3159,7 @@
       "id": 119,
       "code": "QUEST_ID_CHAIN_SHRINE_REPAIR_REQUEST",
       "name": "修复岔路祠堂的委托",
-      "description": "修好位在岔路的破旧祠堂吧。",
+      "description": "修好位于岔路的破旧祠堂吧。",
       "nameTranslations": {
         "ja": "辻の祠の修復依頼",
         "en": "Request to repair the hokora at the crossroads",
@@ -3176,7 +3176,7 @@
         "es": "Repara el santuario del cruce en ruinas.",
         "zh-TW": "修好位於岔路的破舊祠堂吧。",
         "ko": "갈림길에 있는 다 무너져 가는 사당을 고치자.",
-        "zh-CN": "修好位在岔路的破旧祠堂吧。"
+        "zh-CN": "修好位于岔路的破旧祠堂吧。"
       },
       "steps": [
         {
@@ -3271,5 +3271,5 @@
       "steps": []
     }
   ],
-  "build_id": "25640656"
+  "build_id": "27130486"
 }

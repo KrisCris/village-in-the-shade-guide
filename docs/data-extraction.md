@@ -8,9 +8,9 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| `data/generated/build-25640656/` | 当前快照（1.30 版本）：基础提取结果加上补充、核对过的关联信息 |
-| `data/generated/build-25311578/`、`data/generated/build-24969282/` | 之前构建的快照，留作对照，不再更新 |
-| `data/schemas/build-25640656/` | 核对过的表字段偏移（旧构建的表结构也保留在同级目录） |
+| `data/generated/build-27130486/` | 当前快照：基础提取结果加上补充、核对过的关联信息 |
+| `data/generated/build-25640656/`、`data/generated/build-25311578/`、`data/generated/build-24969282/` | 之前构建的快照，留作对照，不再更新 |
+| `data/schemas/build-27130486/` | 核对过的表字段偏移（旧构建的表结构也保留在同级目录） |
 | `data/sources/game-*.json` | 专项解析：地图、游戏规则、钓鱼、采石场、食谱传授、交换、家畜、设备容量、存档编辑器目录等 |
 | `data/sources/` 其余文件 | 站点素材来源、官方头像来源等参考数据 |
 
@@ -26,10 +26,10 @@
 
 ```powershell
 uv sync --extra dev
-uv run honogurashi-data verify-schemas --build-id 25640656
-uv run honogurashi-data extract --build-id 25640656 --output data/raw/review-25640656
-uv run honogurashi-data audit data/raw/review-25640656
-uv run honogurashi-data extract-icons --snapshot data/raw/review-25640656 --output output/review-icons
+uv run honogurashi-data verify-schemas --build-id 27130486
+uv run honogurashi-data extract --build-id 27130486 --output data/raw/review-27130486
+uv run honogurashi-data audit data/raw/review-27130486
+uv run honogurashi-data extract-icons --snapshot data/raw/review-27130486 --output output/review-icons
 ```
 
 `honogurashi-data` 还有 `diff`（比较两个快照）、`inspect-archive`、`inspect-table` 和 `probe` 等子命令，用于研究表结构。
@@ -42,11 +42,13 @@ uv run honogurashi-data extract-icons --snapshot data/raw/review-25640656 --outp
 
 ## 专项工具
 
+农地、加工设备容量、诅咒物品和深夜妖怪的提取脚本仍会核对构建 `25640656` 的可执行文件。这些规则上次在该构建中核实。构建 `27130486` 的可执行文件已变更，运行这四个脚本时会停止提取。
+
 `tools/extract-*.py` 各自负责一类数据，针对特定构建写成，输入、输出和假设要逐个检查，不能当作一键更新流水线。多数脚本直接写入 `data/sources/` 下对应的文件，运行前确认工作区干净，运行后用 `git diff` 核对。
 
 | 类别 | 工具 |
 | --- | --- |
-| 地图与探索 | `extract-map-markers.py`、`extract-exploration-markers.py`、`extract-night-pickups.py`、`extract-farmland.py`、`extract-quarry.py`、`extract-fishing.py`、`extract-natural-occurrence.py` |
+| 地图与探索 | `extract-map-markers.py`、`extract-tree-map.py`、`extract-exploration-markers.py`、`extract-night-pickups.py`、`extract-farmland.py`、`extract-quarry.py`、`extract-fishing.py`、`extract-natural-occurrence.py` |
 | 规则与经济 | `extract-game-rules.py`、`extract-machine-capacities.py`、`extract-livestock-products.py`、`extract-shrine-materials.py`、`extract-kappa-exchange.py`、`extract-night-exchanges.py`、`extract-construction.py`、`extract-sap-trees.py`、`extract-crop-quality.py`、`extract-calendar.py`（节日、品评会、星期、没有深夜的日子和送礼次数） |
 | 食谱与外观 | `extract-recipe-documents.py`、`extract-recipe-lessons.py`、`extract-dinner-parties.py`、`extract-cooking.py`、`extract-appearance-groups.py` |
 | 存档编辑器 | `extract-save-editor-rules.py`、`extract-save-appearance.py`、`extract-save-unlocks.py`、`extract-save-v2-catalogs.py`、`extract-save-map.py`、`extract-save-editor-icons.py` |

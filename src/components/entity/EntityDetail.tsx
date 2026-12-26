@@ -66,8 +66,11 @@ export default function EntityDetail({ model, onOpen }: { model: EntityDetailMod
       <span>{t('产出价值')}<strong>{profit.outputValue}</strong></span>
       <span>{entity.kind === 'processes' ? t('加工增值') : t('净收益')}<strong>{profit.net}</strong></span>
       <span>{entity.kind === 'processes' ? t('每日加工增值') : t('每日净收益')}<strong>{profit.perDay}</strong></span>
-      {profit.harvests && <span>{t('28 日内收获')}<strong>{t('{count} 次',{count:profit.harvests})}</strong></span>}
-    </div><p className="calculation-note">{entity.kind === 'processes' ? t('加工增值＝产出售价－原料直接售价。') : t('按每天浇水、28 天完整季节、同一格地计算。')} {t('当前品质：{quality}。',{quality:model.qualityName})}</p></section>}
+      {profit.harvests && <>
+        <span>{t('收获次数')}<strong>{profit.harvests}</strong></span>
+        <span>{t('播种到最后一次收获')}<strong>{t('{days} 日', {days:profit.durationDays})}</strong></span>
+      </>}
+    </div><p className="calculation-note">{entity.kind === 'processes' ? t('加工增值＝产出售价－原料直接售价。') : t('日净收益＝（一格地的总售价－种子总成本）÷ 从播种到最后一次收获的天数。计入前 28 天的所有收成，跨季才成熟的作物算到第一次收获。')} {t('当前品质：{quality}。',{quality:model.qualityName})}</p></section>}
 
     {locations.length > 0 && <section><h2>{t('出现地点')}</h2><div className="location-list">{locations.map((location) => <div key={location.id}><span>{location.name}</span>{location.secondary && <small>{location.secondary}</small>}</div>)}</div></section>}
 
@@ -75,7 +78,7 @@ export default function EntityDetail({ model, onOpen }: { model: EntityDetailMod
 
     {model.ingredientOptions.length>0&&<section><h2>{t('可替换材料')}</h2>{model.ingredientOptions.map((option,index)=><details key={index}><summary>{option.label} · {t('{count} 种',{count:option.rows.length})}</summary><div className="relation-list">{option.rows.map(row=><RelationRow key={row.key} row={row} onOpen={onOpen}/>)}</div></details>)}</section>}
 
-    {import.meta.env.DEV && <details><summary>{t('别名与数据来源')}</summary><p>{entity.name.aliases.join(' · ')}</p><p>{t('游戏数据构建 25640656；中文优先使用游戏官方简体中文，缺失时由繁体中文转换，并保留日文和内部 ID。')}</p>{typeof entity.source === 'string' && entity.source && <p>{entity.source}</p>}</details>}
+    {import.meta.env.DEV && <details><summary>{t('别名与数据来源')}</summary><p>{entity.name.aliases.join(' · ')}</p><p>{t('游戏数据构建 27130486；中文优先使用游戏官方简体中文，缺失时由繁体中文转换，并保留日文和内部 ID。')}</p>{typeof entity.source === 'string' && entity.source && <p>{entity.source}</p>}</details>}
     <style>{`
       .plan-filters{display:flex;flex-wrap:wrap;align-items:end;gap:1rem}.plan-filters label{display:grid;gap:.4rem;min-width:160px}.entity-detail{max-width:960px}.aliases{color:var(--muted);margin-top:-.6rem}.entity-detail section{margin:2rem 0}.entity-detail h2{font-size:1.25rem;border-bottom:1px solid var(--border);padding-bottom:.55rem}
       .processing-plan{padding:1rem;border:1px solid var(--border);border-radius:12px;margin:.7rem 0}.processing-plan h3{margin-top:0}.processing-plan h4{margin:.8rem 0 .4rem}
